@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+models/
+report/*.aux
+report/*.log
+report/*.out
+report/*.blg
+report/*.bbl

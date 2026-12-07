@@ -1,0 +1,2552 @@
+[
+  {
+    "task_id": "train-clean-020",
+    "split": "train",
+    "scenario": "clean",
+    "item": "valve",
+    "horizon": 28,
+    "budget": 40,
+    "stock": 25,
+    "history": [
+      6,
+      1,
+      1,
+      8
+    ],
+    "request": "Prepare a replenishment suggestion for valve over the next 28 days. The order must stay within budget 40.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "train-clean-000",
+    "split": "train",
+    "scenario": "clean",
+    "item": "sensor",
+    "horizon": 14,
+    "budget": 40,
+    "stock": 9,
+    "history": [
+      3,
+      9,
+      5,
+      7
+    ],
+    "request": "Prepare a replenishment suggestion for sensor over the next 14 days. The order must stay within budget 40.",
+    "gold_quantity": 15
+  },
+  {
+    "task_id": "train-clean-034",
+    "split": "train",
+    "scenario": "clean",
+    "item": "motor",
+    "horizon": 14,
+    "budget": 80,
+    "stock": 11,
+    "history": [
+      6,
+      4,
+      7,
+      3
+    ],
+    "request": "Prepare a replenishment suggestion for motor over the next 14 days. The order must stay within budget 80.",
+    "gold_quantity": 9
+  },
+  {
+    "task_id": "train-tool_failure-014",
+    "split": "train",
+    "scenario": "tool_failure",
+    "item": "cable",
+    "horizon": 7,
+    "budget": 20,
+    "stock": 22,
+    "history": [
+      7,
+      8,
+      6,
+      9
+    ],
+    "request": "Prepare a replenishment suggestion for cable over the next 7 days. The order must stay within budget 20.",
+    "gold_quantity": 8
+  },
+  {
+    "task_id": "train-clean-041",
+    "split": "train",
+    "scenario": "clean",
+    "item": "battery",
+    "horizon": 7,
+    "budget": 40,
+    "stock": 0,
+    "history": [
+      5,
+      1,
+      5,
+      3
+    ],
+    "request": "Prepare a replenishment suggestion for battery over the next 7 days. The order must stay within budget 40.",
+    "gold_quantity": 14
+  },
+  {
+    "task_id": "train-clean-031",
+    "split": "train",
+    "scenario": "clean",
+    "item": "battery",
+    "horizon": 14,
+    "budget": 80,
+    "stock": 25,
+    "history": [
+      1,
+      3,
+      1,
+      7
+    ],
+    "request": "Prepare a replenishment suggestion for battery over the next 14 days. The order must stay within budget 80.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "train-clean-035",
+    "split": "train",
+    "scenario": "clean",
+    "item": "battery",
+    "horizon": 14,
+    "budget": 80,
+    "stock": 13,
+    "history": [
+      9,
+      4,
+      5,
+      7
+    ],
+    "request": "Prepare a replenishment suggestion for battery over the next 14 days. The order must stay within budget 80.",
+    "gold_quantity": 12
+  },
+  {
+    "task_id": "train-missing-046",
+    "split": "train",
+    "scenario": "missing",
+    "item": "filter",
+    "horizon": 28,
+    "budget": 20,
+    "stock": 21,
+    "history": [
+      2,
+      5,
+      2,
+      5
+    ],
+    "request": "Prepare a replenishment suggestion for filter over the next 28 days. The order must stay within budget 20.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "train-missing-030",
+    "split": "train",
+    "scenario": "missing",
+    "item": "battery",
+    "horizon": 14,
+    "budget": 80,
+    "stock": 27,
+    "history": [
+      1,
+      8,
+      5,
+      5
+    ],
+    "request": "Prepare a replenishment suggestion for battery over the next 14 days. The order must stay within budget 80.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "train-clean-015",
+    "split": "train",
+    "scenario": "clean",
+    "item": "sensor",
+    "horizon": 7,
+    "budget": 80,
+    "stock": 2,
+    "history": [
+      6,
+      6,
+      8,
+      3
+    ],
+    "request": "Prepare a replenishment suggestion for sensor over the next 7 days. The order must stay within budget 80.",
+    "gold_quantity": 21
+  },
+  {
+    "task_id": "train-clean-002",
+    "split": "train",
+    "scenario": "clean",
+    "item": "valve",
+    "horizon": 14,
+    "budget": 80,
+    "stock": 1,
+    "history": [
+      5,
+      3,
+      6,
+      6
+    ],
+    "request": "Prepare a replenishment suggestion for valve over the next 14 days. The order must stay within budget 80.",
+    "gold_quantity": 19
+  },
+  {
+    "task_id": "train-clean-026",
+    "split": "train",
+    "scenario": "clean",
+    "item": "motor",
+    "horizon": 7,
+    "budget": 40,
+    "stock": 10,
+    "history": [
+      5,
+      3,
+      9,
+      4
+    ],
+    "request": "Prepare a replenishment suggestion for motor over the next 7 days. The order must stay within budget 40.",
+    "gold_quantity": 11
+  },
+  {
+    "task_id": "train-missing-043",
+    "split": "train",
+    "scenario": "missing",
+    "item": "battery",
+    "horizon": 7,
+    "budget": 40,
+    "stock": 21,
+    "history": [
+      3,
+      4,
+      7,
+      9
+    ],
+    "request": "Prepare a replenishment suggestion for battery over the next 7 days. The order must stay within budget 40.",
+    "gold_quantity": 2
+  },
+  {
+    "task_id": "train-tool_failure-007",
+    "split": "train",
+    "scenario": "tool_failure",
+    "item": "valve",
+    "horizon": 7,
+    "budget": 80,
+    "stock": 16,
+    "history": [
+      8,
+      5,
+      5,
+      3
+    ],
+    "request": "Prepare a replenishment suggestion for valve over the next 7 days. The order must stay within budget 80.",
+    "gold_quantity": 5
+  },
+  {
+    "task_id": "train-clean-033",
+    "split": "train",
+    "scenario": "clean",
+    "item": "battery",
+    "horizon": 28,
+    "budget": 80,
+    "stock": 5,
+    "history": [
+      4,
+      1,
+      4,
+      4
+    ],
+    "request": "Prepare a replenishment suggestion for battery over the next 28 days. The order must stay within budget 80.",
+    "gold_quantity": 8
+  },
+  {
+    "task_id": "train-clean-014",
+    "split": "train",
+    "scenario": "clean",
+    "item": "filter",
+    "horizon": 28,
+    "budget": 40,
+    "stock": 6,
+    "history": [
+      3,
+      5,
+      1,
+      9
+    ],
+    "request": "Prepare a replenishment suggestion for filter over the next 28 days. The order must stay within budget 40.",
+    "gold_quantity": 12
+  },
+  {
+    "task_id": "train-missing-012",
+    "split": "train",
+    "scenario": "missing",
+    "item": "sensor",
+    "horizon": 14,
+    "budget": 80,
+    "stock": 8,
+    "history": [
+      3,
+      2,
+      3,
+      7
+    ],
+    "request": "Prepare a replenishment suggestion for sensor over the next 14 days. The order must stay within budget 80.",
+    "gold_quantity": 7
+  },
+  {
+    "task_id": "train-missing-029",
+    "split": "train",
+    "scenario": "missing",
+    "item": "sensor",
+    "horizon": 7,
+    "budget": 80,
+    "stock": 0,
+    "history": [
+      9,
+      8,
+      7,
+      2
+    ],
+    "request": "Prepare a replenishment suggestion for sensor over the next 7 days. The order must stay within budget 80.",
+    "gold_quantity": 26
+  },
+  {
+    "task_id": "train-tool_failure-028",
+    "split": "train",
+    "scenario": "tool_failure",
+    "item": "filter",
+    "horizon": 7,
+    "budget": 80,
+    "stock": 23,
+    "history": [
+      5,
+      1,
+      5,
+      7
+    ],
+    "request": "Prepare a replenishment suggestion for filter over the next 7 days. The order must stay within budget 80.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "train-missing-034",
+    "split": "train",
+    "scenario": "missing",
+    "item": "valve",
+    "horizon": 7,
+    "budget": 80,
+    "stock": 2,
+    "history": [
+      6,
+      6,
+      8,
+      7
+    ],
+    "request": "Prepare a replenishment suggestion for valve over the next 7 days. The order must stay within budget 80.",
+    "gold_quantity": 25
+  },
+  {
+    "task_id": "train-tool_failure-012",
+    "split": "train",
+    "scenario": "tool_failure",
+    "item": "valve",
+    "horizon": 28,
+    "budget": 20,
+    "stock": 17,
+    "history": [
+      3,
+      3,
+      5,
+      2
+    ],
+    "request": "Prepare a replenishment suggestion for valve over the next 28 days. The order must stay within budget 20.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "train-clean-024",
+    "split": "train",
+    "scenario": "clean",
+    "item": "filter",
+    "horizon": 7,
+    "budget": 40,
+    "stock": 24,
+    "history": [
+      8,
+      5,
+      6,
+      7
+    ],
+    "request": "Prepare a replenishment suggestion for filter over the next 7 days. The order must stay within budget 40.",
+    "gold_quantity": 2
+  },
+  {
+    "task_id": "train-tool_failure-004",
+    "split": "train",
+    "scenario": "tool_failure",
+    "item": "motor",
+    "horizon": 7,
+    "budget": 20,
+    "stock": 14,
+    "history": [
+      9,
+      8,
+      6,
+      7
+    ],
+    "request": "Prepare a replenishment suggestion for motor over the next 7 days. The order must stay within budget 20.",
+    "gold_quantity": 16
+  },
+  {
+    "task_id": "train-tool_failure-033",
+    "split": "train",
+    "scenario": "tool_failure",
+    "item": "battery",
+    "horizon": 14,
+    "budget": 20,
+    "stock": 14,
+    "history": [
+      5,
+      8,
+      1,
+      5
+    ],
+    "request": "Prepare a replenishment suggestion for battery over the next 14 days. The order must stay within budget 20.",
+    "gold_quantity": 5
+  },
+  {
+    "task_id": "train-clean-032",
+    "split": "train",
+    "scenario": "clean",
+    "item": "filter",
+    "horizon": 7,
+    "budget": 20,
+    "stock": 3,
+    "history": [
+      9,
+      1,
+      4,
+      7
+    ],
+    "request": "Prepare a replenishment suggestion for filter over the next 7 days. The order must stay within budget 20.",
+    "gold_quantity": 18
+  },
+  {
+    "task_id": "train-missing-008",
+    "split": "train",
+    "scenario": "missing",
+    "item": "valve",
+    "horizon": 28,
+    "budget": 80,
+    "stock": 3,
+    "history": [
+      6,
+      9,
+      7,
+      3
+    ],
+    "request": "Prepare a replenishment suggestion for valve over the next 28 days. The order must stay within budget 80.",
+    "gold_quantity": 22
+  },
+  {
+    "task_id": "train-clean-012",
+    "split": "train",
+    "scenario": "clean",
+    "item": "sensor",
+    "horizon": 28,
+    "budget": 40,
+    "stock": 2,
+    "history": [
+      9,
+      1,
+      8,
+      4
+    ],
+    "request": "Prepare a replenishment suggestion for sensor over the next 28 days. The order must stay within budget 40.",
+    "gold_quantity": 20
+  },
+  {
+    "task_id": "train-tool_failure-006",
+    "split": "train",
+    "scenario": "tool_failure",
+    "item": "valve",
+    "horizon": 28,
+    "budget": 40,
+    "stock": 25,
+    "history": [
+      3,
+      5,
+      2,
+      8
+    ],
+    "request": "Prepare a replenishment suggestion for valve over the next 28 days. The order must stay within budget 40.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "train-missing-003",
+    "split": "train",
+    "scenario": "missing",
+    "item": "battery",
+    "horizon": 7,
+    "budget": 40,
+    "stock": 15,
+    "history": [
+      5,
+      5,
+      9,
+      1
+    ],
+    "request": "Prepare a replenishment suggestion for battery over the next 7 days. The order must stay within budget 40.",
+    "gold_quantity": 5
+  },
+  {
+    "task_id": "train-tool_failure-021",
+    "split": "train",
+    "scenario": "tool_failure",
+    "item": "sensor",
+    "horizon": 7,
+    "budget": 20,
+    "stock": 14,
+    "history": [
+      6,
+      5,
+      2,
+      4
+    ],
+    "request": "Prepare a replenishment suggestion for sensor over the next 7 days. The order must stay within budget 20.",
+    "gold_quantity": 3
+  },
+  {
+    "task_id": "train-clean-036",
+    "split": "train",
+    "scenario": "clean",
+    "item": "cable",
+    "horizon": 28,
+    "budget": 40,
+    "stock": 28,
+    "history": [
+      4,
+      9,
+      7,
+      7
+    ],
+    "request": "Prepare a replenishment suggestion for cable over the next 28 days. The order must stay within budget 40.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "train-clean-049",
+    "split": "train",
+    "scenario": "clean",
+    "item": "battery",
+    "horizon": 28,
+    "budget": 20,
+    "stock": 30,
+    "history": [
+      4,
+      2,
+      5,
+      7
+    ],
+    "request": "Prepare a replenishment suggestion for battery over the next 28 days. The order must stay within budget 20.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "train-tool_failure-022",
+    "split": "train",
+    "scenario": "tool_failure",
+    "item": "valve",
+    "horizon": 7,
+    "budget": 20,
+    "stock": 9,
+    "history": [
+      3,
+      7,
+      7,
+      4
+    ],
+    "request": "Prepare a replenishment suggestion for valve over the next 7 days. The order must stay within budget 20.",
+    "gold_quantity": 12
+  },
+  {
+    "task_id": "train-tool_failure-048",
+    "split": "train",
+    "scenario": "tool_failure",
+    "item": "sensor",
+    "horizon": 14,
+    "budget": 80,
+    "stock": 4,
+    "history": [
+      5,
+      6,
+      8,
+      2
+    ],
+    "request": "Prepare a replenishment suggestion for sensor over the next 14 days. The order must stay within budget 80.",
+    "gold_quantity": 17
+  },
+  {
+    "task_id": "train-tool_failure-040",
+    "split": "train",
+    "scenario": "tool_failure",
+    "item": "valve",
+    "horizon": 14,
+    "budget": 20,
+    "stock": 27,
+    "history": [
+      6,
+      5,
+      5,
+      9
+    ],
+    "request": "Prepare a replenishment suggestion for valve over the next 14 days. The order must stay within budget 20.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "train-missing-040",
+    "split": "train",
+    "scenario": "missing",
+    "item": "filter",
+    "horizon": 14,
+    "budget": 40,
+    "stock": 7,
+    "history": [
+      9,
+      8,
+      5,
+      8
+    ],
+    "request": "Prepare a replenishment suggestion for filter over the next 14 days. The order must stay within budget 40.",
+    "gold_quantity": 23
+  },
+  {
+    "task_id": "train-tool_failure-038",
+    "split": "train",
+    "scenario": "tool_failure",
+    "item": "battery",
+    "horizon": 7,
+    "budget": 80,
+    "stock": 8,
+    "history": [
+      2,
+      2,
+      5,
+      1
+    ],
+    "request": "Prepare a replenishment suggestion for battery over the next 7 days. The order must stay within budget 80.",
+    "gold_quantity": 2
+  },
+  {
+    "task_id": "train-missing-005",
+    "split": "train",
+    "scenario": "missing",
+    "item": "cable",
+    "horizon": 28,
+    "budget": 40,
+    "stock": 4,
+    "history": [
+      8,
+      7,
+      3,
+      9
+    ],
+    "request": "Prepare a replenishment suggestion for cable over the next 28 days. The order must stay within budget 40.",
+    "gold_quantity": 23
+  },
+  {
+    "task_id": "train-clean-001",
+    "split": "train",
+    "scenario": "clean",
+    "item": "battery",
+    "horizon": 28,
+    "budget": 80,
+    "stock": 5,
+    "history": [
+      9,
+      9,
+      9,
+      7
+    ],
+    "request": "Prepare a replenishment suggestion for battery over the next 28 days. The order must stay within budget 80.",
+    "gold_quantity": 29
+  },
+  {
+    "task_id": "train-tool_failure-000",
+    "split": "train",
+    "scenario": "tool_failure",
+    "item": "filter",
+    "horizon": 14,
+    "budget": 80,
+    "stock": 13,
+    "history": [
+      1,
+      7,
+      3,
+      4
+    ],
+    "request": "Prepare a replenishment suggestion for filter over the next 14 days. The order must stay within budget 80.",
+    "gold_quantity": 2
+  },
+  {
+    "task_id": "train-missing-033",
+    "split": "train",
+    "scenario": "missing",
+    "item": "motor",
+    "horizon": 7,
+    "budget": 80,
+    "stock": 0,
+    "history": [
+      7,
+      2,
+      4,
+      8
+    ],
+    "request": "Prepare a replenishment suggestion for motor over the next 7 days. The order must stay within budget 80.",
+    "gold_quantity": 21
+  },
+  {
+    "task_id": "train-tool_failure-011",
+    "split": "train",
+    "scenario": "tool_failure",
+    "item": "filter",
+    "horizon": 14,
+    "budget": 20,
+    "stock": 23,
+    "history": [
+      4,
+      2,
+      2,
+      7
+    ],
+    "request": "Prepare a replenishment suggestion for filter over the next 14 days. The order must stay within budget 20.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "train-missing-036",
+    "split": "train",
+    "scenario": "missing",
+    "item": "battery",
+    "horizon": 7,
+    "budget": 80,
+    "stock": 29,
+    "history": [
+      9,
+      2,
+      3,
+      8
+    ],
+    "request": "Prepare a replenishment suggestion for battery over the next 7 days. The order must stay within budget 80.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "train-tool_failure-009",
+    "split": "train",
+    "scenario": "tool_failure",
+    "item": "sensor",
+    "horizon": 28,
+    "budget": 20,
+    "stock": 3,
+    "history": [
+      2,
+      9,
+      9,
+      1
+    ],
+    "request": "Prepare a replenishment suggestion for sensor over the next 28 days. The order must stay within budget 20.",
+    "gold_quantity": 18
+  },
+  {
+    "task_id": "train-missing-026",
+    "split": "train",
+    "scenario": "missing",
+    "item": "cable",
+    "horizon": 7,
+    "budget": 80,
+    "stock": 7,
+    "history": [
+      2,
+      2,
+      7,
+      1
+    ],
+    "request": "Prepare a replenishment suggestion for cable over the next 7 days. The order must stay within budget 80.",
+    "gold_quantity": 5
+  },
+  {
+    "task_id": "train-missing-032",
+    "split": "train",
+    "scenario": "missing",
+    "item": "cable",
+    "horizon": 7,
+    "budget": 40,
+    "stock": 17,
+    "history": [
+      9,
+      2,
+      3,
+      7
+    ],
+    "request": "Prepare a replenishment suggestion for cable over the next 7 days. The order must stay within budget 40.",
+    "gold_quantity": 4
+  },
+  {
+    "task_id": "train-clean-027",
+    "split": "train",
+    "scenario": "clean",
+    "item": "sensor",
+    "horizon": 14,
+    "budget": 80,
+    "stock": 27,
+    "history": [
+      2,
+      9,
+      9,
+      3
+    ],
+    "request": "Prepare a replenishment suggestion for sensor over the next 14 days. The order must stay within budget 80.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "train-missing-002",
+    "split": "train",
+    "scenario": "missing",
+    "item": "motor",
+    "horizon": 14,
+    "budget": 80,
+    "stock": 28,
+    "history": [
+      1,
+      1,
+      2,
+      7
+    ],
+    "request": "Prepare a replenishment suggestion for motor over the next 14 days. The order must stay within budget 80.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "train-missing-001",
+    "split": "train",
+    "scenario": "missing",
+    "item": "motor",
+    "horizon": 28,
+    "budget": 20,
+    "stock": 16,
+    "history": [
+      7,
+      8,
+      8,
+      6
+    ],
+    "request": "Prepare a replenishment suggestion for motor over the next 28 days. The order must stay within budget 20.",
+    "gold_quantity": 13
+  },
+  {
+    "task_id": "train-tool_failure-039",
+    "split": "train",
+    "scenario": "tool_failure",
+    "item": "battery",
+    "horizon": 28,
+    "budget": 40,
+    "stock": 27,
+    "history": [
+      2,
+      1,
+      4,
+      3
+    ],
+    "request": "Prepare a replenishment suggestion for battery over the next 28 days. The order must stay within budget 40.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "train-missing-004",
+    "split": "train",
+    "scenario": "missing",
+    "item": "valve",
+    "horizon": 14,
+    "budget": 20,
+    "stock": 14,
+    "history": [
+      1,
+      7,
+      5,
+      3
+    ],
+    "request": "Prepare a replenishment suggestion for valve over the next 14 days. The order must stay within budget 20.",
+    "gold_quantity": 2
+  },
+  {
+    "task_id": "train-clean-044",
+    "split": "train",
+    "scenario": "clean",
+    "item": "valve",
+    "horizon": 14,
+    "budget": 20,
+    "stock": 5,
+    "history": [
+      1,
+      3,
+      8,
+      1
+    ],
+    "request": "Prepare a replenishment suggestion for valve over the next 14 days. The order must stay within budget 20.",
+    "gold_quantity": 8
+  },
+  {
+    "task_id": "train-tool_failure-041",
+    "split": "train",
+    "scenario": "tool_failure",
+    "item": "motor",
+    "horizon": 14,
+    "budget": 40,
+    "stock": 26,
+    "history": [
+      5,
+      9,
+      5,
+      8
+    ],
+    "request": "Prepare a replenishment suggestion for motor over the next 14 days. The order must stay within budget 40.",
+    "gold_quantity": 1
+  },
+  {
+    "task_id": "train-tool_failure-045",
+    "split": "train",
+    "scenario": "tool_failure",
+    "item": "motor",
+    "horizon": 7,
+    "budget": 40,
+    "stock": 30,
+    "history": [
+      3,
+      9,
+      9,
+      7
+    ],
+    "request": "Prepare a replenishment suggestion for motor over the next 7 days. The order must stay within budget 40.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "train-clean-023",
+    "split": "train",
+    "scenario": "clean",
+    "item": "battery",
+    "horizon": 14,
+    "budget": 80,
+    "stock": 16,
+    "history": [
+      7,
+      9,
+      1,
+      4
+    ],
+    "request": "Prepare a replenishment suggestion for battery over the next 14 days. The order must stay within budget 80.",
+    "gold_quantity": 5
+  },
+  {
+    "task_id": "train-clean-011",
+    "split": "train",
+    "scenario": "clean",
+    "item": "battery",
+    "horizon": 28,
+    "budget": 80,
+    "stock": 6,
+    "history": [
+      9,
+      4,
+      9,
+      8
+    ],
+    "request": "Prepare a replenishment suggestion for battery over the next 28 days. The order must stay within budget 80.",
+    "gold_quantity": 24
+  },
+  {
+    "task_id": "train-clean-022",
+    "split": "train",
+    "scenario": "clean",
+    "item": "motor",
+    "horizon": 7,
+    "budget": 80,
+    "stock": 3,
+    "history": [
+      6,
+      6,
+      1,
+      1
+    ],
+    "request": "Prepare a replenishment suggestion for motor over the next 7 days. The order must stay within budget 80.",
+    "gold_quantity": 11
+  },
+  {
+    "task_id": "train-missing-038",
+    "split": "train",
+    "scenario": "missing",
+    "item": "valve",
+    "horizon": 14,
+    "budget": 20,
+    "stock": 11,
+    "history": [
+      7,
+      8,
+      9,
+      2
+    ],
+    "request": "Prepare a replenishment suggestion for valve over the next 14 days. The order must stay within budget 20.",
+    "gold_quantity": 15
+  },
+  {
+    "task_id": "train-clean-045",
+    "split": "train",
+    "scenario": "clean",
+    "item": "cable",
+    "horizon": 7,
+    "budget": 40,
+    "stock": 10,
+    "history": [
+      5,
+      9,
+      3,
+      1
+    ],
+    "request": "Prepare a replenishment suggestion for cable over the next 7 days. The order must stay within budget 40.",
+    "gold_quantity": 8
+  },
+  {
+    "task_id": "train-missing-022",
+    "split": "train",
+    "scenario": "missing",
+    "item": "battery",
+    "horizon": 14,
+    "budget": 20,
+    "stock": 27,
+    "history": [
+      3,
+      3,
+      1,
+      9
+    ],
+    "request": "Prepare a replenishment suggestion for battery over the next 14 days. The order must stay within budget 20.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "train-missing-027",
+    "split": "train",
+    "scenario": "missing",
+    "item": "valve",
+    "horizon": 14,
+    "budget": 20,
+    "stock": 28,
+    "history": [
+      7,
+      7,
+      3,
+      1
+    ],
+    "request": "Prepare a replenishment suggestion for valve over the next 14 days. The order must stay within budget 20.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "train-tool_failure-020",
+    "split": "train",
+    "scenario": "tool_failure",
+    "item": "battery",
+    "horizon": 14,
+    "budget": 40,
+    "stock": 26,
+    "history": [
+      4,
+      8,
+      3,
+      9
+    ],
+    "request": "Prepare a replenishment suggestion for battery over the next 14 days. The order must stay within budget 40.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "train-clean-042",
+    "split": "train",
+    "scenario": "clean",
+    "item": "cable",
+    "horizon": 28,
+    "budget": 80,
+    "stock": 1,
+    "history": [
+      9,
+      1,
+      6,
+      8
+    ],
+    "request": "Prepare a replenishment suggestion for cable over the next 28 days. The order must stay within budget 80.",
+    "gold_quantity": 23
+  },
+  {
+    "task_id": "train-tool_failure-002",
+    "split": "train",
+    "scenario": "tool_failure",
+    "item": "filter",
+    "horizon": 7,
+    "budget": 40,
+    "stock": 10,
+    "history": [
+      9,
+      6,
+      3,
+      5
+    ],
+    "request": "Prepare a replenishment suggestion for filter over the next 7 days. The order must stay within budget 40.",
+    "gold_quantity": 13
+  },
+  {
+    "task_id": "train-tool_failure-018",
+    "split": "train",
+    "scenario": "tool_failure",
+    "item": "valve",
+    "horizon": 7,
+    "budget": 20,
+    "stock": 28,
+    "history": [
+      4,
+      7,
+      7,
+      7
+    ],
+    "request": "Prepare a replenishment suggestion for valve over the next 7 days. The order must stay within budget 20.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "train-missing-009",
+    "split": "train",
+    "scenario": "missing",
+    "item": "cable",
+    "horizon": 14,
+    "budget": 20,
+    "stock": 22,
+    "history": [
+      4,
+      3,
+      3,
+      6
+    ],
+    "request": "Prepare a replenishment suggestion for cable over the next 14 days. The order must stay within budget 20.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "train-missing-048",
+    "split": "train",
+    "scenario": "missing",
+    "item": "valve",
+    "horizon": 14,
+    "budget": 20,
+    "stock": 27,
+    "history": [
+      7,
+      7,
+      9,
+      3
+    ],
+    "request": "Prepare a replenishment suggestion for valve over the next 14 days. The order must stay within budget 20.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "train-tool_failure-026",
+    "split": "train",
+    "scenario": "tool_failure",
+    "item": "cable",
+    "horizon": 14,
+    "budget": 80,
+    "stock": 19,
+    "history": [
+      8,
+      5,
+      6,
+      8
+    ],
+    "request": "Prepare a replenishment suggestion for cable over the next 14 days. The order must stay within budget 80.",
+    "gold_quantity": 8
+  },
+  {
+    "task_id": "train-tool_failure-001",
+    "split": "train",
+    "scenario": "tool_failure",
+    "item": "cable",
+    "horizon": 7,
+    "budget": 40,
+    "stock": 1,
+    "history": [
+      5,
+      9,
+      2,
+      5
+    ],
+    "request": "Prepare a replenishment suggestion for cable over the next 7 days. The order must stay within budget 40.",
+    "gold_quantity": 20
+  },
+  {
+    "task_id": "train-tool_failure-049",
+    "split": "train",
+    "scenario": "tool_failure",
+    "item": "battery",
+    "horizon": 14,
+    "budget": 80,
+    "stock": 30,
+    "history": [
+      8,
+      2,
+      4,
+      2
+    ],
+    "request": "Prepare a replenishment suggestion for battery over the next 14 days. The order must stay within budget 80.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "train-tool_failure-016",
+    "split": "train",
+    "scenario": "tool_failure",
+    "item": "valve",
+    "horizon": 7,
+    "budget": 20,
+    "stock": 21,
+    "history": [
+      7,
+      7,
+      9,
+      3
+    ],
+    "request": "Prepare a replenishment suggestion for valve over the next 7 days. The order must stay within budget 20.",
+    "gold_quantity": 5
+  },
+  {
+    "task_id": "train-missing-028",
+    "split": "train",
+    "scenario": "missing",
+    "item": "valve",
+    "horizon": 28,
+    "budget": 40,
+    "stock": 9,
+    "history": [
+      7,
+      8,
+      1,
+      6
+    ],
+    "request": "Prepare a replenishment suggestion for valve over the next 28 days. The order must stay within budget 40.",
+    "gold_quantity": 13
+  },
+  {
+    "task_id": "train-clean-007",
+    "split": "train",
+    "scenario": "clean",
+    "item": "filter",
+    "horizon": 7,
+    "budget": 20,
+    "stock": 19,
+    "history": [
+      7,
+      1,
+      4,
+      4
+    ],
+    "request": "Prepare a replenishment suggestion for filter over the next 7 days. The order must stay within budget 20.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "train-missing-017",
+    "split": "train",
+    "scenario": "missing",
+    "item": "valve",
+    "horizon": 7,
+    "budget": 40,
+    "stock": 4,
+    "history": [
+      2,
+      4,
+      8,
+      7
+    ],
+    "request": "Prepare a replenishment suggestion for valve over the next 7 days. The order must stay within budget 40.",
+    "gold_quantity": 17
+  },
+  {
+    "task_id": "train-clean-008",
+    "split": "train",
+    "scenario": "clean",
+    "item": "valve",
+    "horizon": 28,
+    "budget": 80,
+    "stock": 25,
+    "history": [
+      7,
+      6,
+      4,
+      2
+    ],
+    "request": "Prepare a replenishment suggestion for valve over the next 28 days. The order must stay within budget 80.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "train-clean-025",
+    "split": "train",
+    "scenario": "clean",
+    "item": "filter",
+    "horizon": 7,
+    "budget": 20,
+    "stock": 23,
+    "history": [
+      8,
+      5,
+      2,
+      7
+    ],
+    "request": "Prepare a replenishment suggestion for filter over the next 7 days. The order must stay within budget 20.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "train-missing-018",
+    "split": "train",
+    "scenario": "missing",
+    "item": "motor",
+    "horizon": 7,
+    "budget": 40,
+    "stock": 28,
+    "history": [
+      3,
+      4,
+      1,
+      9
+    ],
+    "request": "Prepare a replenishment suggestion for motor over the next 7 days. The order must stay within budget 40.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "train-missing-019",
+    "split": "train",
+    "scenario": "missing",
+    "item": "battery",
+    "horizon": 28,
+    "budget": 20,
+    "stock": 13,
+    "history": [
+      3,
+      6,
+      5,
+      1
+    ],
+    "request": "Prepare a replenishment suggestion for battery over the next 28 days. The order must stay within budget 20.",
+    "gold_quantity": 2
+  },
+  {
+    "task_id": "train-missing-039",
+    "split": "train",
+    "scenario": "missing",
+    "item": "battery",
+    "horizon": 7,
+    "budget": 40,
+    "stock": 1,
+    "history": [
+      2,
+      2,
+      2,
+      7
+    ],
+    "request": "Prepare a replenishment suggestion for battery over the next 7 days. The order must stay within budget 40.",
+    "gold_quantity": 12
+  },
+  {
+    "task_id": "train-missing-014",
+    "split": "train",
+    "scenario": "missing",
+    "item": "sensor",
+    "horizon": 14,
+    "budget": 80,
+    "stock": 12,
+    "history": [
+      5,
+      1,
+      2,
+      7
+    ],
+    "request": "Prepare a replenishment suggestion for sensor over the next 14 days. The order must stay within budget 80.",
+    "gold_quantity": 3
+  },
+  {
+    "task_id": "train-tool_failure-017",
+    "split": "train",
+    "scenario": "tool_failure",
+    "item": "valve",
+    "horizon": 7,
+    "budget": 20,
+    "stock": 18,
+    "history": [
+      2,
+      1,
+      7,
+      9
+    ],
+    "request": "Prepare a replenishment suggestion for valve over the next 7 days. The order must stay within budget 20.",
+    "gold_quantity": 1
+  },
+  {
+    "task_id": "train-tool_failure-013",
+    "split": "train",
+    "scenario": "tool_failure",
+    "item": "cable",
+    "horizon": 7,
+    "budget": 20,
+    "stock": 24,
+    "history": [
+      4,
+      4,
+      4,
+      5
+    ],
+    "request": "Prepare a replenishment suggestion for cable over the next 7 days. The order must stay within budget 20.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "train-tool_failure-043",
+    "split": "train",
+    "scenario": "tool_failure",
+    "item": "cable",
+    "horizon": 14,
+    "budget": 20,
+    "stock": 6,
+    "history": [
+      9,
+      9,
+      3,
+      5
+    ],
+    "request": "Prepare a replenishment suggestion for cable over the next 14 days. The order must stay within budget 20.",
+    "gold_quantity": 20
+  },
+  {
+    "task_id": "train-missing-010",
+    "split": "train",
+    "scenario": "missing",
+    "item": "motor",
+    "horizon": 14,
+    "budget": 20,
+    "stock": 12,
+    "history": [
+      3,
+      2,
+      9,
+      5
+    ],
+    "request": "Prepare a replenishment suggestion for motor over the next 14 days. The order must stay within budget 20.",
+    "gold_quantity": 7
+  },
+  {
+    "task_id": "train-clean-040",
+    "split": "train",
+    "scenario": "clean",
+    "item": "valve",
+    "horizon": 14,
+    "budget": 20,
+    "stock": 16,
+    "history": [
+      9,
+      8,
+      9,
+      4
+    ],
+    "request": "Prepare a replenishment suggestion for valve over the next 14 days. The order must stay within budget 20.",
+    "gold_quantity": 14
+  },
+  {
+    "task_id": "train-clean-010",
+    "split": "train",
+    "scenario": "clean",
+    "item": "motor",
+    "horizon": 14,
+    "budget": 40,
+    "stock": 23,
+    "history": [
+      6,
+      9,
+      6,
+      7
+    ],
+    "request": "Prepare a replenishment suggestion for motor over the next 14 days. The order must stay within budget 40.",
+    "gold_quantity": 5
+  },
+  {
+    "task_id": "train-tool_failure-047",
+    "split": "train",
+    "scenario": "tool_failure",
+    "item": "valve",
+    "horizon": 7,
+    "budget": 40,
+    "stock": 25,
+    "history": [
+      8,
+      7,
+      3,
+      7
+    ],
+    "request": "Prepare a replenishment suggestion for valve over the next 7 days. The order must stay within budget 40.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "train-clean-005",
+    "split": "train",
+    "scenario": "clean",
+    "item": "battery",
+    "horizon": 7,
+    "budget": 20,
+    "stock": 11,
+    "history": [
+      2,
+      6,
+      6,
+      1
+    ],
+    "request": "Prepare a replenishment suggestion for battery over the next 7 days. The order must stay within budget 20.",
+    "gold_quantity": 4
+  },
+  {
+    "task_id": "train-tool_failure-005",
+    "split": "train",
+    "scenario": "tool_failure",
+    "item": "sensor",
+    "horizon": 14,
+    "budget": 80,
+    "stock": 10,
+    "history": [
+      3,
+      6,
+      2,
+      2
+    ],
+    "request": "Prepare a replenishment suggestion for sensor over the next 14 days. The order must stay within budget 80.",
+    "gold_quantity": 3
+  },
+  {
+    "task_id": "train-missing-035",
+    "split": "train",
+    "scenario": "missing",
+    "item": "valve",
+    "horizon": 7,
+    "budget": 80,
+    "stock": 15,
+    "history": [
+      6,
+      8,
+      6,
+      9
+    ],
+    "request": "Prepare a replenishment suggestion for valve over the next 7 days. The order must stay within budget 80.",
+    "gold_quantity": 14
+  },
+  {
+    "task_id": "train-clean-030",
+    "split": "train",
+    "scenario": "clean",
+    "item": "valve",
+    "horizon": 14,
+    "budget": 80,
+    "stock": 6,
+    "history": [
+      1,
+      3,
+      9,
+      3
+    ],
+    "request": "Prepare a replenishment suggestion for valve over the next 14 days. The order must stay within budget 80.",
+    "gold_quantity": 10
+  },
+  {
+    "task_id": "train-tool_failure-046",
+    "split": "train",
+    "scenario": "tool_failure",
+    "item": "cable",
+    "horizon": 28,
+    "budget": 20,
+    "stock": 14,
+    "history": [
+      6,
+      9,
+      6,
+      8
+    ],
+    "request": "Prepare a replenishment suggestion for cable over the next 28 days. The order must stay within budget 20.",
+    "gold_quantity": 15
+  },
+  {
+    "task_id": "train-tool_failure-027",
+    "split": "train",
+    "scenario": "tool_failure",
+    "item": "valve",
+    "horizon": 14,
+    "budget": 80,
+    "stock": 9,
+    "history": [
+      8,
+      7,
+      9,
+      4
+    ],
+    "request": "Prepare a replenishment suggestion for valve over the next 14 days. The order must stay within budget 80.",
+    "gold_quantity": 19
+  },
+  {
+    "task_id": "train-missing-015",
+    "split": "train",
+    "scenario": "missing",
+    "item": "valve",
+    "horizon": 7,
+    "budget": 40,
+    "stock": 29,
+    "history": [
+      5,
+      6,
+      4,
+      6
+    ],
+    "request": "Prepare a replenishment suggestion for valve over the next 7 days. The order must stay within budget 40.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "train-missing-007",
+    "split": "train",
+    "scenario": "missing",
+    "item": "cable",
+    "horizon": 28,
+    "budget": 40,
+    "stock": 5,
+    "history": [
+      4,
+      9,
+      4,
+      7
+    ],
+    "request": "Prepare a replenishment suggestion for cable over the next 28 days. The order must stay within budget 40.",
+    "gold_quantity": 19
+  },
+  {
+    "task_id": "train-clean-018",
+    "split": "train",
+    "scenario": "clean",
+    "item": "sensor",
+    "horizon": 7,
+    "budget": 80,
+    "stock": 0,
+    "history": [
+      9,
+      1,
+      4,
+      2
+    ],
+    "request": "Prepare a replenishment suggestion for sensor over the next 7 days. The order must stay within budget 80.",
+    "gold_quantity": 16
+  },
+  {
+    "task_id": "train-tool_failure-024",
+    "split": "train",
+    "scenario": "tool_failure",
+    "item": "motor",
+    "horizon": 7,
+    "budget": 20,
+    "stock": 2,
+    "history": [
+      1,
+      6,
+      6,
+      3
+    ],
+    "request": "Prepare a replenishment suggestion for motor over the next 7 days. The order must stay within budget 20.",
+    "gold_quantity": 14
+  },
+  {
+    "task_id": "train-clean-028",
+    "split": "train",
+    "scenario": "clean",
+    "item": "sensor",
+    "horizon": 14,
+    "budget": 80,
+    "stock": 25,
+    "history": [
+      8,
+      9,
+      4,
+      2
+    ],
+    "request": "Prepare a replenishment suggestion for sensor over the next 14 days. The order must stay within budget 80.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "train-missing-047",
+    "split": "train",
+    "scenario": "missing",
+    "item": "battery",
+    "horizon": 28,
+    "budget": 80,
+    "stock": 12,
+    "history": [
+      7,
+      8,
+      8,
+      7
+    ],
+    "request": "Prepare a replenishment suggestion for battery over the next 28 days. The order must stay within budget 80.",
+    "gold_quantity": 18
+  },
+  {
+    "task_id": "train-tool_failure-032",
+    "split": "train",
+    "scenario": "tool_failure",
+    "item": "sensor",
+    "horizon": 28,
+    "budget": 40,
+    "stock": 4,
+    "history": [
+      4,
+      3,
+      5,
+      9
+    ],
+    "request": "Prepare a replenishment suggestion for sensor over the next 28 days. The order must stay within budget 40.",
+    "gold_quantity": 17
+  },
+  {
+    "task_id": "train-clean-048",
+    "split": "train",
+    "scenario": "clean",
+    "item": "filter",
+    "horizon": 14,
+    "budget": 80,
+    "stock": 22,
+    "history": [
+      6,
+      1,
+      6,
+      3
+    ],
+    "request": "Prepare a replenishment suggestion for filter over the next 14 days. The order must stay within budget 80.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "train-missing-013",
+    "split": "train",
+    "scenario": "missing",
+    "item": "valve",
+    "horizon": 14,
+    "budget": 20,
+    "stock": 18,
+    "history": [
+      7,
+      3,
+      6,
+      1
+    ],
+    "request": "Prepare a replenishment suggestion for valve over the next 14 days. The order must stay within budget 20.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "train-missing-044",
+    "split": "train",
+    "scenario": "missing",
+    "item": "motor",
+    "horizon": 14,
+    "budget": 80,
+    "stock": 12,
+    "history": [
+      5,
+      8,
+      3,
+      8
+    ],
+    "request": "Prepare a replenishment suggestion for motor over the next 14 days. The order must stay within budget 80.",
+    "gold_quantity": 12
+  },
+  {
+    "task_id": "train-clean-017",
+    "split": "train",
+    "scenario": "clean",
+    "item": "battery",
+    "horizon": 14,
+    "budget": 40,
+    "stock": 25,
+    "history": [
+      4,
+      3,
+      8,
+      3
+    ],
+    "request": "Prepare a replenishment suggestion for battery over the next 14 days. The order must stay within budget 40.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "train-clean-043",
+    "split": "train",
+    "scenario": "clean",
+    "item": "battery",
+    "horizon": 14,
+    "budget": 20,
+    "stock": 21,
+    "history": [
+      4,
+      7,
+      8,
+      6
+    ],
+    "request": "Prepare a replenishment suggestion for battery over the next 14 days. The order must stay within budget 20.",
+    "gold_quantity": 4
+  },
+  {
+    "task_id": "train-missing-041",
+    "split": "train",
+    "scenario": "missing",
+    "item": "sensor",
+    "horizon": 7,
+    "budget": 20,
+    "stock": 14,
+    "history": [
+      8,
+      1,
+      3,
+      8
+    ],
+    "request": "Prepare a replenishment suggestion for sensor over the next 7 days. The order must stay within budget 20.",
+    "gold_quantity": 6
+  },
+  {
+    "task_id": "train-tool_failure-031",
+    "split": "train",
+    "scenario": "tool_failure",
+    "item": "sensor",
+    "horizon": 7,
+    "budget": 80,
+    "stock": 1,
+    "history": [
+      5,
+      3,
+      3,
+      6
+    ],
+    "request": "Prepare a replenishment suggestion for sensor over the next 7 days. The order must stay within budget 80.",
+    "gold_quantity": 16
+  },
+  {
+    "task_id": "train-clean-003",
+    "split": "train",
+    "scenario": "clean",
+    "item": "valve",
+    "horizon": 14,
+    "budget": 40,
+    "stock": 9,
+    "history": [
+      3,
+      3,
+      6,
+      3
+    ],
+    "request": "Prepare a replenishment suggestion for valve over the next 14 days. The order must stay within budget 40.",
+    "gold_quantity": 6
+  },
+  {
+    "task_id": "train-tool_failure-023",
+    "split": "train",
+    "scenario": "tool_failure",
+    "item": "filter",
+    "horizon": 28,
+    "budget": 40,
+    "stock": 22,
+    "history": [
+      4,
+      1,
+      1,
+      2
+    ],
+    "request": "Prepare a replenishment suggestion for filter over the next 28 days. The order must stay within budget 40.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "train-clean-039",
+    "split": "train",
+    "scenario": "clean",
+    "item": "motor",
+    "horizon": 28,
+    "budget": 20,
+    "stock": 12,
+    "history": [
+      7,
+      1,
+      1,
+      7
+    ],
+    "request": "Prepare a replenishment suggestion for motor over the next 28 days. The order must stay within budget 20.",
+    "gold_quantity": 4
+  },
+  {
+    "task_id": "train-missing-011",
+    "split": "train",
+    "scenario": "missing",
+    "item": "filter",
+    "horizon": 7,
+    "budget": 40,
+    "stock": 18,
+    "history": [
+      5,
+      9,
+      8,
+      4
+    ],
+    "request": "Prepare a replenishment suggestion for filter over the next 7 days. The order must stay within budget 40.",
+    "gold_quantity": 8
+  },
+  {
+    "task_id": "train-missing-021",
+    "split": "train",
+    "scenario": "missing",
+    "item": "sensor",
+    "horizon": 7,
+    "budget": 40,
+    "stock": 2,
+    "history": [
+      7,
+      1,
+      8,
+      9
+    ],
+    "request": "Prepare a replenishment suggestion for sensor over the next 7 days. The order must stay within budget 40.",
+    "gold_quantity": 23
+  },
+  {
+    "task_id": "train-missing-016",
+    "split": "train",
+    "scenario": "missing",
+    "item": "valve",
+    "horizon": 28,
+    "budget": 20,
+    "stock": 15,
+    "history": [
+      7,
+      6,
+      3,
+      7
+    ],
+    "request": "Prepare a replenishment suggestion for valve over the next 28 days. The order must stay within budget 20.",
+    "gold_quantity": 8
+  },
+  {
+    "task_id": "train-clean-019",
+    "split": "train",
+    "scenario": "clean",
+    "item": "cable",
+    "horizon": 28,
+    "budget": 80,
+    "stock": 14,
+    "history": [
+      3,
+      8,
+      4,
+      8
+    ],
+    "request": "Prepare a replenishment suggestion for cable over the next 28 days. The order must stay within budget 80.",
+    "gold_quantity": 9
+  },
+  {
+    "task_id": "train-tool_failure-010",
+    "split": "train",
+    "scenario": "tool_failure",
+    "item": "motor",
+    "horizon": 28,
+    "budget": 40,
+    "stock": 22,
+    "history": [
+      7,
+      4,
+      3,
+      9
+    ],
+    "request": "Prepare a replenishment suggestion for motor over the next 28 days. The order must stay within budget 40.",
+    "gold_quantity": 1
+  },
+  {
+    "task_id": "train-missing-031",
+    "split": "train",
+    "scenario": "missing",
+    "item": "valve",
+    "horizon": 7,
+    "budget": 40,
+    "stock": 11,
+    "history": [
+      4,
+      1,
+      4,
+      2
+    ],
+    "request": "Prepare a replenishment suggestion for valve over the next 7 days. The order must stay within budget 40.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "train-tool_failure-003",
+    "split": "train",
+    "scenario": "tool_failure",
+    "item": "cable",
+    "horizon": 28,
+    "budget": 40,
+    "stock": 5,
+    "history": [
+      4,
+      8,
+      7,
+      7
+    ],
+    "request": "Prepare a replenishment suggestion for cable over the next 28 days. The order must stay within budget 40.",
+    "gold_quantity": 21
+  },
+  {
+    "task_id": "train-tool_failure-025",
+    "split": "train",
+    "scenario": "tool_failure",
+    "item": "battery",
+    "horizon": 7,
+    "budget": 40,
+    "stock": 17,
+    "history": [
+      8,
+      8,
+      5,
+      1
+    ],
+    "request": "Prepare a replenishment suggestion for battery over the next 7 days. The order must stay within budget 40.",
+    "gold_quantity": 5
+  },
+  {
+    "task_id": "train-tool_failure-042",
+    "split": "train",
+    "scenario": "tool_failure",
+    "item": "sensor",
+    "horizon": 28,
+    "budget": 20,
+    "stock": 11,
+    "history": [
+      4,
+      5,
+      1,
+      9
+    ],
+    "request": "Prepare a replenishment suggestion for sensor over the next 28 days. The order must stay within budget 20.",
+    "gold_quantity": 8
+  },
+  {
+    "task_id": "train-clean-004",
+    "split": "train",
+    "scenario": "clean",
+    "item": "motor",
+    "horizon": 7,
+    "budget": 20,
+    "stock": 30,
+    "history": [
+      1,
+      8,
+      7,
+      9
+    ],
+    "request": "Prepare a replenishment suggestion for motor over the next 7 days. The order must stay within budget 20.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "train-clean-009",
+    "split": "train",
+    "scenario": "clean",
+    "item": "valve",
+    "horizon": 28,
+    "budget": 80,
+    "stock": 11,
+    "history": [
+      2,
+      7,
+      3,
+      1
+    ],
+    "request": "Prepare a replenishment suggestion for valve over the next 28 days. The order must stay within budget 80.",
+    "gold_quantity": 2
+  },
+  {
+    "task_id": "train-tool_failure-035",
+    "split": "train",
+    "scenario": "tool_failure",
+    "item": "battery",
+    "horizon": 28,
+    "budget": 40,
+    "stock": 26,
+    "history": [
+      6,
+      7,
+      7,
+      3
+    ],
+    "request": "Prepare a replenishment suggestion for battery over the next 28 days. The order must stay within budget 40.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "train-missing-025",
+    "split": "train",
+    "scenario": "missing",
+    "item": "battery",
+    "horizon": 28,
+    "budget": 80,
+    "stock": 10,
+    "history": [
+      9,
+      5,
+      9,
+      1
+    ],
+    "request": "Prepare a replenishment suggestion for battery over the next 28 days. The order must stay within budget 80.",
+    "gold_quantity": 14
+  },
+  {
+    "task_id": "train-tool_failure-037",
+    "split": "train",
+    "scenario": "tool_failure",
+    "item": "battery",
+    "horizon": 14,
+    "budget": 40,
+    "stock": 5,
+    "history": [
+      4,
+      9,
+      3,
+      5
+    ],
+    "request": "Prepare a replenishment suggestion for battery over the next 14 days. The order must stay within budget 40.",
+    "gold_quantity": 16
+  },
+  {
+    "task_id": "train-tool_failure-030",
+    "split": "train",
+    "scenario": "tool_failure",
+    "item": "battery",
+    "horizon": 14,
+    "budget": 40,
+    "stock": 15,
+    "history": [
+      5,
+      4,
+      3,
+      2
+    ],
+    "request": "Prepare a replenishment suggestion for battery over the next 14 days. The order must stay within budget 40.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "train-missing-024",
+    "split": "train",
+    "scenario": "missing",
+    "item": "motor",
+    "horizon": 7,
+    "budget": 80,
+    "stock": 13,
+    "history": [
+      2,
+      4,
+      3,
+      8
+    ],
+    "request": "Prepare a replenishment suggestion for motor over the next 7 days. The order must stay within budget 80.",
+    "gold_quantity": 4
+  },
+  {
+    "task_id": "train-clean-046",
+    "split": "train",
+    "scenario": "clean",
+    "item": "filter",
+    "horizon": 28,
+    "budget": 20,
+    "stock": 23,
+    "history": [
+      1,
+      9,
+      2,
+      9
+    ],
+    "request": "Prepare a replenishment suggestion for filter over the next 28 days. The order must stay within budget 20.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "train-tool_failure-034",
+    "split": "train",
+    "scenario": "tool_failure",
+    "item": "sensor",
+    "horizon": 28,
+    "budget": 40,
+    "stock": 14,
+    "history": [
+      1,
+      7,
+      5,
+      6
+    ],
+    "request": "Prepare a replenishment suggestion for sensor over the next 28 days. The order must stay within budget 40.",
+    "gold_quantity": 5
+  },
+  {
+    "task_id": "train-clean-013",
+    "split": "train",
+    "scenario": "clean",
+    "item": "sensor",
+    "horizon": 28,
+    "budget": 80,
+    "stock": 23,
+    "history": [
+      8,
+      1,
+      6,
+      3
+    ],
+    "request": "Prepare a replenishment suggestion for sensor over the next 28 days. The order must stay within budget 80.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "train-missing-045",
+    "split": "train",
+    "scenario": "missing",
+    "item": "sensor",
+    "horizon": 14,
+    "budget": 40,
+    "stock": 21,
+    "history": [
+      3,
+      7,
+      1,
+      9
+    ],
+    "request": "Prepare a replenishment suggestion for sensor over the next 14 days. The order must stay within budget 40.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "train-tool_failure-029",
+    "split": "train",
+    "scenario": "tool_failure",
+    "item": "filter",
+    "horizon": 14,
+    "budget": 40,
+    "stock": 24,
+    "history": [
+      6,
+      2,
+      3,
+      5
+    ],
+    "request": "Prepare a replenishment suggestion for filter over the next 14 days. The order must stay within budget 40.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "train-missing-006",
+    "split": "train",
+    "scenario": "missing",
+    "item": "valve",
+    "horizon": 28,
+    "budget": 40,
+    "stock": 15,
+    "history": [
+      7,
+      2,
+      2,
+      1
+    ],
+    "request": "Prepare a replenishment suggestion for valve over the next 28 days. The order must stay within budget 40.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "train-missing-049",
+    "split": "train",
+    "scenario": "missing",
+    "item": "cable",
+    "horizon": 28,
+    "budget": 40,
+    "stock": 22,
+    "history": [
+      1,
+      7,
+      4,
+      4
+    ],
+    "request": "Prepare a replenishment suggestion for cable over the next 28 days. The order must stay within budget 40.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "train-clean-021",
+    "split": "train",
+    "scenario": "clean",
+    "item": "valve",
+    "horizon": 28,
+    "budget": 20,
+    "stock": 1,
+    "history": [
+      9,
+      9,
+      7,
+      8
+    ],
+    "request": "Prepare a replenishment suggestion for valve over the next 28 days. The order must stay within budget 20.",
+    "gold_quantity": 20
+  },
+  {
+    "task_id": "train-clean-038",
+    "split": "train",
+    "scenario": "clean",
+    "item": "filter",
+    "horizon": 28,
+    "budget": 80,
+    "stock": 26,
+    "history": [
+      2,
+      5,
+      6,
+      2
+    ],
+    "request": "Prepare a replenishment suggestion for filter over the next 28 days. The order must stay within budget 80.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "train-tool_failure-019",
+    "split": "train",
+    "scenario": "tool_failure",
+    "item": "sensor",
+    "horizon": 7,
+    "budget": 20,
+    "stock": 15,
+    "history": [
+      6,
+      5,
+      1,
+      3
+    ],
+    "request": "Prepare a replenishment suggestion for sensor over the next 7 days. The order must stay within budget 20.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "train-missing-037",
+    "split": "train",
+    "scenario": "missing",
+    "item": "sensor",
+    "horizon": 14,
+    "budget": 40,
+    "stock": 21,
+    "history": [
+      9,
+      9,
+      6,
+      6
+    ],
+    "request": "Prepare a replenishment suggestion for sensor over the next 14 days. The order must stay within budget 40.",
+    "gold_quantity": 9
+  },
+  {
+    "task_id": "train-tool_failure-036",
+    "split": "train",
+    "scenario": "tool_failure",
+    "item": "filter",
+    "horizon": 7,
+    "budget": 80,
+    "stock": 10,
+    "history": [
+      4,
+      5,
+      7,
+      4
+    ],
+    "request": "Prepare a replenishment suggestion for filter over the next 7 days. The order must stay within budget 80.",
+    "gold_quantity": 10
+  },
+  {
+    "task_id": "train-tool_failure-008",
+    "split": "train",
+    "scenario": "tool_failure",
+    "item": "valve",
+    "horizon": 14,
+    "budget": 80,
+    "stock": 14,
+    "history": [
+      5,
+      6,
+      8,
+      1
+    ],
+    "request": "Prepare a replenishment suggestion for valve over the next 14 days. The order must stay within budget 80.",
+    "gold_quantity": 6
+  },
+  {
+    "task_id": "train-tool_failure-015",
+    "split": "train",
+    "scenario": "tool_failure",
+    "item": "battery",
+    "horizon": 14,
+    "budget": 80,
+    "stock": 2,
+    "history": [
+      7,
+      5,
+      5,
+      4
+    ],
+    "request": "Prepare a replenishment suggestion for battery over the next 14 days. The order must stay within budget 80.",
+    "gold_quantity": 19
+  },
+  {
+    "task_id": "train-clean-006",
+    "split": "train",
+    "scenario": "clean",
+    "item": "valve",
+    "horizon": 14,
+    "budget": 80,
+    "stock": 8,
+    "history": [
+      5,
+      1,
+      9,
+      7
+    ],
+    "request": "Prepare a replenishment suggestion for valve over the next 14 days. The order must stay within budget 80.",
+    "gold_quantity": 14
+  },
+  {
+    "task_id": "train-missing-023",
+    "split": "train",
+    "scenario": "missing",
+    "item": "filter",
+    "horizon": 28,
+    "budget": 20,
+    "stock": 25,
+    "history": [
+      5,
+      2,
+      2,
+      2
+    ],
+    "request": "Prepare a replenishment suggestion for filter over the next 28 days. The order must stay within budget 20.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "train-clean-037",
+    "split": "train",
+    "scenario": "clean",
+    "item": "motor",
+    "horizon": 7,
+    "budget": 40,
+    "stock": 1,
+    "history": [
+      4,
+      8,
+      8,
+      8
+    ],
+    "request": "Prepare a replenishment suggestion for motor over the next 7 days. The order must stay within budget 40.",
+    "gold_quantity": 27
+  },
+  {
+    "task_id": "train-missing-000",
+    "split": "train",
+    "scenario": "missing",
+    "item": "sensor",
+    "horizon": 28,
+    "budget": 40,
+    "stock": 0,
+    "history": [
+      1,
+      8,
+      8,
+      3
+    ],
+    "request": "Prepare a replenishment suggestion for sensor over the next 28 days. The order must stay within budget 40.",
+    "gold_quantity": 20
+  },
+  {
+    "task_id": "train-clean-047",
+    "split": "train",
+    "scenario": "clean",
+    "item": "cable",
+    "horizon": 28,
+    "budget": 40,
+    "stock": 28,
+    "history": [
+      5,
+      4,
+      5,
+      7
+    ],
+    "request": "Prepare a replenishment suggestion for cable over the next 28 days. The order must stay within budget 40.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "train-clean-029",
+    "split": "train",
+    "scenario": "clean",
+    "item": "motor",
+    "horizon": 28,
+    "budget": 20,
+    "stock": 14,
+    "history": [
+      8,
+      9,
+      3,
+      6
+    ],
+    "request": "Prepare a replenishment suggestion for motor over the next 28 days. The order must stay within budget 20.",
+    "gold_quantity": 12
+  },
+  {
+    "task_id": "train-missing-020",
+    "split": "train",
+    "scenario": "missing",
+    "item": "filter",
+    "horizon": 14,
+    "budget": 20,
+    "stock": 12,
+    "history": [
+      7,
+      1,
+      7,
+      2
+    ],
+    "request": "Prepare a replenishment suggestion for filter over the next 14 days. The order must stay within budget 20.",
+    "gold_quantity": 5
+  },
+  {
+    "task_id": "train-clean-016",
+    "split": "train",
+    "scenario": "clean",
+    "item": "cable",
+    "horizon": 14,
+    "budget": 20,
+    "stock": 22,
+    "history": [
+      9,
+      4,
+      9,
+      9
+    ],
+    "request": "Prepare a replenishment suggestion for cable over the next 14 days. The order must stay within budget 20.",
+    "gold_quantity": 9
+  },
+  {
+    "task_id": "train-missing-042",
+    "split": "train",
+    "scenario": "missing",
+    "item": "cable",
+    "horizon": 7,
+    "budget": 20,
+    "stock": 0,
+    "history": [
+      4,
+      2,
+      8,
+      6
+    ],
+    "request": "Prepare a replenishment suggestion for cable over the next 7 days. The order must stay within budget 20.",
+    "gold_quantity": 20
+  },
+  {
+    "task_id": "train-tool_failure-044",
+    "split": "train",
+    "scenario": "tool_failure",
+    "item": "sensor",
+    "horizon": 28,
+    "budget": 40,
+    "stock": 22,
+    "history": [
+      2,
+      6,
+      6,
+      3
+    ],
+    "request": "Prepare a replenishment suggestion for sensor over the next 28 days. The order must stay within budget 40.",
+    "gold_quantity": 0
+  }
+]

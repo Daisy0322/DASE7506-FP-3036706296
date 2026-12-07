@@ -1,0 +1,2042 @@
+[
+  {
+    "task_id": "test-tool_failure-014",
+    "split": "test",
+    "scenario": "tool_failure",
+    "item": "cable",
+    "horizon": 7,
+    "budget": 40,
+    "stock": 18,
+    "history": [
+      4,
+      5,
+      8,
+      9
+    ],
+    "request": "Prepare a replenishment suggestion for cable over the next 7 days. The order must stay within budget 40.",
+    "gold_quantity": 8
+  },
+  {
+    "task_id": "test-missing-032",
+    "split": "test",
+    "scenario": "missing",
+    "item": "motor",
+    "horizon": 7,
+    "budget": 20,
+    "stock": 27,
+    "history": [
+      7,
+      2,
+      8,
+      1
+    ],
+    "request": "Prepare a replenishment suggestion for motor over the next 7 days. The order must stay within budget 20.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "test-tool_failure-008",
+    "split": "test",
+    "scenario": "tool_failure",
+    "item": "battery",
+    "horizon": 7,
+    "budget": 40,
+    "stock": 21,
+    "history": [
+      6,
+      1,
+      3,
+      4
+    ],
+    "request": "Prepare a replenishment suggestion for battery over the next 7 days. The order must stay within budget 40.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "test-missing-011",
+    "split": "test",
+    "scenario": "missing",
+    "item": "motor",
+    "horizon": 28,
+    "budget": 40,
+    "stock": 21,
+    "history": [
+      4,
+      9,
+      3,
+      1
+    ],
+    "request": "Prepare a replenishment suggestion for motor over the next 28 days. The order must stay within budget 40.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "test-missing-002",
+    "split": "test",
+    "scenario": "missing",
+    "item": "valve",
+    "horizon": 28,
+    "budget": 40,
+    "stock": 27,
+    "history": [
+      1,
+      6,
+      5,
+      8
+    ],
+    "request": "Prepare a replenishment suggestion for valve over the next 28 days. The order must stay within budget 40.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "test-clean-030",
+    "split": "test",
+    "scenario": "clean",
+    "item": "filter",
+    "horizon": 7,
+    "budget": 80,
+    "stock": 12,
+    "history": [
+      8,
+      7,
+      5,
+      7
+    ],
+    "request": "Prepare a replenishment suggestion for filter over the next 7 days. The order must stay within budget 80.",
+    "gold_quantity": 15
+  },
+  {
+    "task_id": "test-clean-000",
+    "split": "test",
+    "scenario": "clean",
+    "item": "motor",
+    "horizon": 7,
+    "budget": 80,
+    "stock": 11,
+    "history": [
+      9,
+      7,
+      4,
+      7
+    ],
+    "request": "Prepare a replenishment suggestion for motor over the next 7 days. The order must stay within budget 80.",
+    "gold_quantity": 16
+  },
+  {
+    "task_id": "test-tool_failure-029",
+    "split": "test",
+    "scenario": "tool_failure",
+    "item": "cable",
+    "horizon": 14,
+    "budget": 80,
+    "stock": 20,
+    "history": [
+      8,
+      4,
+      2,
+      4
+    ],
+    "request": "Prepare a replenishment suggestion for cable over the next 14 days. The order must stay within budget 80.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "test-missing-030",
+    "split": "test",
+    "scenario": "missing",
+    "item": "valve",
+    "horizon": 28,
+    "budget": 80,
+    "stock": 13,
+    "history": [
+      2,
+      7,
+      6,
+      9
+    ],
+    "request": "Prepare a replenishment suggestion for valve over the next 28 days. The order must stay within budget 80.",
+    "gold_quantity": 11
+  },
+  {
+    "task_id": "test-clean-025",
+    "split": "test",
+    "scenario": "clean",
+    "item": "battery",
+    "horizon": 7,
+    "budget": 40,
+    "stock": 17,
+    "history": [
+      9,
+      2,
+      4,
+      6
+    ],
+    "request": "Prepare a replenishment suggestion for battery over the next 7 days. The order must stay within budget 40.",
+    "gold_quantity": 4
+  },
+  {
+    "task_id": "test-clean-005",
+    "split": "test",
+    "scenario": "clean",
+    "item": "motor",
+    "horizon": 28,
+    "budget": 20,
+    "stock": 13,
+    "history": [
+      5,
+      4,
+      4,
+      6
+    ],
+    "request": "Prepare a replenishment suggestion for motor over the next 28 days. The order must stay within budget 20.",
+    "gold_quantity": 6
+  },
+  {
+    "task_id": "test-missing-033",
+    "split": "test",
+    "scenario": "missing",
+    "item": "sensor",
+    "horizon": 7,
+    "budget": 20,
+    "stock": 4,
+    "history": [
+      4,
+      2,
+      8,
+      2
+    ],
+    "request": "Prepare a replenishment suggestion for sensor over the next 7 days. The order must stay within budget 20.",
+    "gold_quantity": 12
+  },
+  {
+    "task_id": "test-clean-035",
+    "split": "test",
+    "scenario": "clean",
+    "item": "battery",
+    "horizon": 14,
+    "budget": 40,
+    "stock": 1,
+    "history": [
+      2,
+      2,
+      3,
+      6
+    ],
+    "request": "Prepare a replenishment suggestion for battery over the next 14 days. The order must stay within budget 40.",
+    "gold_quantity": 12
+  },
+  {
+    "task_id": "test-missing-036",
+    "split": "test",
+    "scenario": "missing",
+    "item": "battery",
+    "horizon": 28,
+    "budget": 80,
+    "stock": 18,
+    "history": [
+      1,
+      9,
+      7,
+      9
+    ],
+    "request": "Prepare a replenishment suggestion for battery over the next 28 days. The order must stay within budget 80.",
+    "gold_quantity": 8
+  },
+  {
+    "task_id": "test-clean-002",
+    "split": "test",
+    "scenario": "clean",
+    "item": "sensor",
+    "horizon": 14,
+    "budget": 80,
+    "stock": 0,
+    "history": [
+      5,
+      9,
+      7,
+      8
+    ],
+    "request": "Prepare a replenishment suggestion for sensor over the next 14 days. The order must stay within budget 80.",
+    "gold_quantity": 29
+  },
+  {
+    "task_id": "test-clean-010",
+    "split": "test",
+    "scenario": "clean",
+    "item": "motor",
+    "horizon": 7,
+    "budget": 20,
+    "stock": 12,
+    "history": [
+      8,
+      6,
+      7,
+      1
+    ],
+    "request": "Prepare a replenishment suggestion for motor over the next 7 days. The order must stay within budget 20.",
+    "gold_quantity": 10
+  },
+  {
+    "task_id": "test-tool_failure-011",
+    "split": "test",
+    "scenario": "tool_failure",
+    "item": "valve",
+    "horizon": 28,
+    "budget": 40,
+    "stock": 24,
+    "history": [
+      2,
+      2,
+      5,
+      2
+    ],
+    "request": "Prepare a replenishment suggestion for valve over the next 28 days. The order must stay within budget 40.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "test-missing-014",
+    "split": "test",
+    "scenario": "missing",
+    "item": "cable",
+    "horizon": 28,
+    "budget": 80,
+    "stock": 3,
+    "history": [
+      3,
+      8,
+      8,
+      4
+    ],
+    "request": "Prepare a replenishment suggestion for cable over the next 28 days. The order must stay within budget 80.",
+    "gold_quantity": 20
+  },
+  {
+    "task_id": "test-missing-039",
+    "split": "test",
+    "scenario": "missing",
+    "item": "valve",
+    "horizon": 14,
+    "budget": 80,
+    "stock": 29,
+    "history": [
+      5,
+      8,
+      6,
+      2
+    ],
+    "request": "Prepare a replenishment suggestion for valve over the next 14 days. The order must stay within budget 80.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "test-tool_failure-002",
+    "split": "test",
+    "scenario": "tool_failure",
+    "item": "sensor",
+    "horizon": 28,
+    "budget": 80,
+    "stock": 27,
+    "history": [
+      7,
+      2,
+      5,
+      2
+    ],
+    "request": "Prepare a replenishment suggestion for sensor over the next 28 days. The order must stay within budget 80.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "test-missing-005",
+    "split": "test",
+    "scenario": "missing",
+    "item": "battery",
+    "horizon": 7,
+    "budget": 40,
+    "stock": 12,
+    "history": [
+      2,
+      3,
+      1,
+      1
+    ],
+    "request": "Prepare a replenishment suggestion for battery over the next 7 days. The order must stay within budget 40.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "test-tool_failure-030",
+    "split": "test",
+    "scenario": "tool_failure",
+    "item": "filter",
+    "horizon": 28,
+    "budget": 40,
+    "stock": 12,
+    "history": [
+      5,
+      4,
+      6,
+      6
+    ],
+    "request": "Prepare a replenishment suggestion for filter over the next 28 days. The order must stay within budget 40.",
+    "gold_quantity": 9
+  },
+  {
+    "task_id": "test-tool_failure-003",
+    "split": "test",
+    "scenario": "tool_failure",
+    "item": "battery",
+    "horizon": 7,
+    "budget": 20,
+    "stock": 15,
+    "history": [
+      4,
+      4,
+      9,
+      2
+    ],
+    "request": "Prepare a replenishment suggestion for battery over the next 7 days. The order must stay within budget 20.",
+    "gold_quantity": 4
+  },
+  {
+    "task_id": "test-missing-016",
+    "split": "test",
+    "scenario": "missing",
+    "item": "cable",
+    "horizon": 14,
+    "budget": 40,
+    "stock": 29,
+    "history": [
+      1,
+      4,
+      2,
+      3
+    ],
+    "request": "Prepare a replenishment suggestion for cable over the next 14 days. The order must stay within budget 40.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "test-tool_failure-020",
+    "split": "test",
+    "scenario": "tool_failure",
+    "item": "battery",
+    "horizon": 7,
+    "budget": 40,
+    "stock": 1,
+    "history": [
+      9,
+      8,
+      7,
+      3
+    ],
+    "request": "Prepare a replenishment suggestion for battery over the next 7 days. The order must stay within budget 40.",
+    "gold_quantity": 26
+  },
+  {
+    "task_id": "test-missing-029",
+    "split": "test",
+    "scenario": "missing",
+    "item": "sensor",
+    "horizon": 28,
+    "budget": 80,
+    "stock": 25,
+    "history": [
+      9,
+      1,
+      8,
+      6
+    ],
+    "request": "Prepare a replenishment suggestion for sensor over the next 28 days. The order must stay within budget 80.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "test-clean-033",
+    "split": "test",
+    "scenario": "clean",
+    "item": "sensor",
+    "horizon": 28,
+    "budget": 80,
+    "stock": 20,
+    "history": [
+      2,
+      2,
+      2,
+      8
+    ],
+    "request": "Prepare a replenishment suggestion for sensor over the next 28 days. The order must stay within budget 80.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "test-clean-021",
+    "split": "test",
+    "scenario": "clean",
+    "item": "valve",
+    "horizon": 7,
+    "budget": 80,
+    "stock": 14,
+    "history": [
+      1,
+      9,
+      8,
+      6
+    ],
+    "request": "Prepare a replenishment suggestion for valve over the next 7 days. The order must stay within budget 80.",
+    "gold_quantity": 10
+  },
+  {
+    "task_id": "test-clean-038",
+    "split": "test",
+    "scenario": "clean",
+    "item": "motor",
+    "horizon": 7,
+    "budget": 20,
+    "stock": 23,
+    "history": [
+      3,
+      3,
+      1,
+      9
+    ],
+    "request": "Prepare a replenishment suggestion for motor over the next 7 days. The order must stay within budget 20.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "test-clean-015",
+    "split": "test",
+    "scenario": "clean",
+    "item": "motor",
+    "horizon": 14,
+    "budget": 20,
+    "stock": 4,
+    "history": [
+      1,
+      7,
+      4,
+      4
+    ],
+    "request": "Prepare a replenishment suggestion for motor over the next 14 days. The order must stay within budget 20.",
+    "gold_quantity": 12
+  },
+  {
+    "task_id": "test-tool_failure-013",
+    "split": "test",
+    "scenario": "tool_failure",
+    "item": "cable",
+    "horizon": 7,
+    "budget": 20,
+    "stock": 9,
+    "history": [
+      8,
+      7,
+      3,
+      7
+    ],
+    "request": "Prepare a replenishment suggestion for cable over the next 7 days. The order must stay within budget 20.",
+    "gold_quantity": 16
+  },
+  {
+    "task_id": "test-clean-018",
+    "split": "test",
+    "scenario": "clean",
+    "item": "battery",
+    "horizon": 28,
+    "budget": 80,
+    "stock": 12,
+    "history": [
+      3,
+      4,
+      9,
+      4
+    ],
+    "request": "Prepare a replenishment suggestion for battery over the next 28 days. The order must stay within budget 80.",
+    "gold_quantity": 8
+  },
+  {
+    "task_id": "test-clean-006",
+    "split": "test",
+    "scenario": "clean",
+    "item": "sensor",
+    "horizon": 28,
+    "budget": 40,
+    "stock": 30,
+    "history": [
+      3,
+      7,
+      3,
+      4
+    ],
+    "request": "Prepare a replenishment suggestion for sensor over the next 28 days. The order must stay within budget 40.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "test-tool_failure-024",
+    "split": "test",
+    "scenario": "tool_failure",
+    "item": "valve",
+    "horizon": 28,
+    "budget": 80,
+    "stock": 17,
+    "history": [
+      9,
+      8,
+      5,
+      6
+    ],
+    "request": "Prepare a replenishment suggestion for valve over the next 28 days. The order must stay within budget 80.",
+    "gold_quantity": 11
+  },
+  {
+    "task_id": "test-tool_failure-023",
+    "split": "test",
+    "scenario": "tool_failure",
+    "item": "sensor",
+    "horizon": 14,
+    "budget": 80,
+    "stock": 0,
+    "history": [
+      5,
+      5,
+      8,
+      5
+    ],
+    "request": "Prepare a replenishment suggestion for sensor over the next 14 days. The order must stay within budget 80.",
+    "gold_quantity": 23
+  },
+  {
+    "task_id": "test-tool_failure-017",
+    "split": "test",
+    "scenario": "tool_failure",
+    "item": "battery",
+    "horizon": 7,
+    "budget": 40,
+    "stock": 12,
+    "history": [
+      3,
+      6,
+      6,
+      1
+    ],
+    "request": "Prepare a replenishment suggestion for battery over the next 7 days. The order must stay within budget 40.",
+    "gold_quantity": 4
+  },
+  {
+    "task_id": "test-missing-026",
+    "split": "test",
+    "scenario": "missing",
+    "item": "cable",
+    "horizon": 7,
+    "budget": 80,
+    "stock": 6,
+    "history": [
+      5,
+      5,
+      2,
+      4
+    ],
+    "request": "Prepare a replenishment suggestion for cable over the next 7 days. The order must stay within budget 80.",
+    "gold_quantity": 10
+  },
+  {
+    "task_id": "test-missing-022",
+    "split": "test",
+    "scenario": "missing",
+    "item": "valve",
+    "horizon": 14,
+    "budget": 40,
+    "stock": 9,
+    "history": [
+      9,
+      7,
+      9,
+      2
+    ],
+    "request": "Prepare a replenishment suggestion for valve over the next 14 days. The order must stay within budget 40.",
+    "gold_quantity": 18
+  },
+  {
+    "task_id": "test-missing-008",
+    "split": "test",
+    "scenario": "missing",
+    "item": "filter",
+    "horizon": 7,
+    "budget": 20,
+    "stock": 30,
+    "history": [
+      8,
+      9,
+      2,
+      7
+    ],
+    "request": "Prepare a replenishment suggestion for filter over the next 7 days. The order must stay within budget 20.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "test-clean-028",
+    "split": "test",
+    "scenario": "clean",
+    "item": "filter",
+    "horizon": 28,
+    "budget": 80,
+    "stock": 8,
+    "history": [
+      9,
+      4,
+      6,
+      1
+    ],
+    "request": "Prepare a replenishment suggestion for filter over the next 28 days. The order must stay within budget 80.",
+    "gold_quantity": 12
+  },
+  {
+    "task_id": "test-missing-037",
+    "split": "test",
+    "scenario": "missing",
+    "item": "filter",
+    "horizon": 28,
+    "budget": 20,
+    "stock": 10,
+    "history": [
+      7,
+      7,
+      1,
+      3
+    ],
+    "request": "Prepare a replenishment suggestion for filter over the next 28 days. The order must stay within budget 20.",
+    "gold_quantity": 8
+  },
+  {
+    "task_id": "test-tool_failure-035",
+    "split": "test",
+    "scenario": "tool_failure",
+    "item": "valve",
+    "horizon": 28,
+    "budget": 80,
+    "stock": 0,
+    "history": [
+      5,
+      8,
+      5,
+      7
+    ],
+    "request": "Prepare a replenishment suggestion for valve over the next 28 days. The order must stay within budget 80.",
+    "gold_quantity": 25
+  },
+  {
+    "task_id": "test-clean-016",
+    "split": "test",
+    "scenario": "clean",
+    "item": "valve",
+    "horizon": 14,
+    "budget": 20,
+    "stock": 25,
+    "history": [
+      2,
+      3,
+      7,
+      1
+    ],
+    "request": "Prepare a replenishment suggestion for valve over the next 14 days. The order must stay within budget 20.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "test-missing-009",
+    "split": "test",
+    "scenario": "missing",
+    "item": "battery",
+    "horizon": 7,
+    "budget": 20,
+    "stock": 16,
+    "history": [
+      9,
+      8,
+      5,
+      5
+    ],
+    "request": "Prepare a replenishment suggestion for battery over the next 7 days. The order must stay within budget 20.",
+    "gold_quantity": 11
+  },
+  {
+    "task_id": "test-tool_failure-015",
+    "split": "test",
+    "scenario": "tool_failure",
+    "item": "filter",
+    "horizon": 28,
+    "budget": 20,
+    "stock": 1,
+    "history": [
+      2,
+      3,
+      2,
+      6
+    ],
+    "request": "Prepare a replenishment suggestion for filter over the next 28 days. The order must stay within budget 20.",
+    "gold_quantity": 12
+  },
+  {
+    "task_id": "test-tool_failure-038",
+    "split": "test",
+    "scenario": "tool_failure",
+    "item": "battery",
+    "horizon": 28,
+    "budget": 20,
+    "stock": 14,
+    "history": [
+      3,
+      4,
+      2,
+      1
+    ],
+    "request": "Prepare a replenishment suggestion for battery over the next 28 days. The order must stay within budget 20.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "test-tool_failure-028",
+    "split": "test",
+    "scenario": "tool_failure",
+    "item": "cable",
+    "horizon": 14,
+    "budget": 40,
+    "stock": 27,
+    "history": [
+      9,
+      2,
+      3,
+      6
+    ],
+    "request": "Prepare a replenishment suggestion for cable over the next 14 days. The order must stay within budget 40.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "test-missing-000",
+    "split": "test",
+    "scenario": "missing",
+    "item": "sensor",
+    "horizon": 7,
+    "budget": 80,
+    "stock": 20,
+    "history": [
+      8,
+      9,
+      6,
+      8
+    ],
+    "request": "Prepare a replenishment suggestion for sensor over the next 7 days. The order must stay within budget 80.",
+    "gold_quantity": 11
+  },
+  {
+    "task_id": "test-missing-025",
+    "split": "test",
+    "scenario": "missing",
+    "item": "motor",
+    "horizon": 28,
+    "budget": 40,
+    "stock": 22,
+    "history": [
+      4,
+      5,
+      2,
+      3
+    ],
+    "request": "Prepare a replenishment suggestion for motor over the next 28 days. The order must stay within budget 40.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "test-clean-024",
+    "split": "test",
+    "scenario": "clean",
+    "item": "filter",
+    "horizon": 28,
+    "budget": 40,
+    "stock": 8,
+    "history": [
+      7,
+      2,
+      7,
+      5
+    ],
+    "request": "Prepare a replenishment suggestion for filter over the next 28 days. The order must stay within budget 40.",
+    "gold_quantity": 13
+  },
+  {
+    "task_id": "test-missing-012",
+    "split": "test",
+    "scenario": "missing",
+    "item": "cable",
+    "horizon": 7,
+    "budget": 40,
+    "stock": 16,
+    "history": [
+      5,
+      7,
+      2,
+      2
+    ],
+    "request": "Prepare a replenishment suggestion for cable over the next 7 days. The order must stay within budget 40.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "test-missing-018",
+    "split": "test",
+    "scenario": "missing",
+    "item": "motor",
+    "horizon": 28,
+    "budget": 20,
+    "stock": 21,
+    "history": [
+      4,
+      6,
+      6,
+      2
+    ],
+    "request": "Prepare a replenishment suggestion for motor over the next 28 days. The order must stay within budget 20.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "test-missing-007",
+    "split": "test",
+    "scenario": "missing",
+    "item": "filter",
+    "horizon": 7,
+    "budget": 40,
+    "stock": 0,
+    "history": [
+      1,
+      8,
+      6,
+      9
+    ],
+    "request": "Prepare a replenishment suggestion for filter over the next 7 days. The order must stay within budget 40.",
+    "gold_quantity": 24
+  },
+  {
+    "task_id": "test-tool_failure-006",
+    "split": "test",
+    "scenario": "tool_failure",
+    "item": "valve",
+    "horizon": 28,
+    "budget": 40,
+    "stock": 21,
+    "history": [
+      8,
+      7,
+      1,
+      9
+    ],
+    "request": "Prepare a replenishment suggestion for valve over the next 28 days. The order must stay within budget 40.",
+    "gold_quantity": 4
+  },
+  {
+    "task_id": "test-tool_failure-000",
+    "split": "test",
+    "scenario": "tool_failure",
+    "item": "filter",
+    "horizon": 14,
+    "budget": 80,
+    "stock": 19,
+    "history": [
+      9,
+      8,
+      9,
+      3
+    ],
+    "request": "Prepare a replenishment suggestion for filter over the next 14 days. The order must stay within budget 80.",
+    "gold_quantity": 10
+  },
+  {
+    "task_id": "test-clean-009",
+    "split": "test",
+    "scenario": "clean",
+    "item": "filter",
+    "horizon": 14,
+    "budget": 40,
+    "stock": 25,
+    "history": [
+      6,
+      3,
+      3,
+      7
+    ],
+    "request": "Prepare a replenishment suggestion for filter over the next 14 days. The order must stay within budget 40.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "test-tool_failure-039",
+    "split": "test",
+    "scenario": "tool_failure",
+    "item": "motor",
+    "horizon": 14,
+    "budget": 20,
+    "stock": 23,
+    "history": [
+      3,
+      5,
+      1,
+      5
+    ],
+    "request": "Prepare a replenishment suggestion for motor over the next 14 days. The order must stay within budget 20.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "test-missing-020",
+    "split": "test",
+    "scenario": "missing",
+    "item": "cable",
+    "horizon": 7,
+    "budget": 40,
+    "stock": 28,
+    "history": [
+      5,
+      5,
+      3,
+      2
+    ],
+    "request": "Prepare a replenishment suggestion for cable over the next 7 days. The order must stay within budget 40.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "test-tool_failure-027",
+    "split": "test",
+    "scenario": "tool_failure",
+    "item": "motor",
+    "horizon": 14,
+    "budget": 20,
+    "stock": 4,
+    "history": [
+      2,
+      1,
+      2,
+      1
+    ],
+    "request": "Prepare a replenishment suggestion for motor over the next 14 days. The order must stay within budget 20.",
+    "gold_quantity": 2
+  },
+  {
+    "task_id": "test-clean-036",
+    "split": "test",
+    "scenario": "clean",
+    "item": "filter",
+    "horizon": 28,
+    "budget": 40,
+    "stock": 10,
+    "history": [
+      2,
+      2,
+      6,
+      8
+    ],
+    "request": "Prepare a replenishment suggestion for filter over the next 28 days. The order must stay within budget 40.",
+    "gold_quantity": 8
+  },
+  {
+    "task_id": "test-missing-001",
+    "split": "test",
+    "scenario": "missing",
+    "item": "battery",
+    "horizon": 28,
+    "budget": 20,
+    "stock": 30,
+    "history": [
+      9,
+      3,
+      5,
+      6
+    ],
+    "request": "Prepare a replenishment suggestion for battery over the next 28 days. The order must stay within budget 20.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "test-missing-021",
+    "split": "test",
+    "scenario": "missing",
+    "item": "valve",
+    "horizon": 14,
+    "budget": 40,
+    "stock": 28,
+    "history": [
+      5,
+      1,
+      2,
+      3
+    ],
+    "request": "Prepare a replenishment suggestion for valve over the next 14 days. The order must stay within budget 40.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "test-missing-038",
+    "split": "test",
+    "scenario": "missing",
+    "item": "valve",
+    "horizon": 7,
+    "budget": 20,
+    "stock": 21,
+    "history": [
+      4,
+      5,
+      3,
+      7
+    ],
+    "request": "Prepare a replenishment suggestion for valve over the next 7 days. The order must stay within budget 20.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "test-missing-028",
+    "split": "test",
+    "scenario": "missing",
+    "item": "sensor",
+    "horizon": 28,
+    "budget": 80,
+    "stock": 17,
+    "history": [
+      5,
+      4,
+      4,
+      4
+    ],
+    "request": "Prepare a replenishment suggestion for sensor over the next 28 days. The order must stay within budget 80.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "test-clean-039",
+    "split": "test",
+    "scenario": "clean",
+    "item": "valve",
+    "horizon": 7,
+    "budget": 20,
+    "stock": 14,
+    "history": [
+      1,
+      8,
+      7,
+      9
+    ],
+    "request": "Prepare a replenishment suggestion for valve over the next 7 days. The order must stay within budget 20.",
+    "gold_quantity": 11
+  },
+  {
+    "task_id": "test-missing-013",
+    "split": "test",
+    "scenario": "missing",
+    "item": "cable",
+    "horizon": 7,
+    "budget": 20,
+    "stock": 9,
+    "history": [
+      5,
+      1,
+      2,
+      2
+    ],
+    "request": "Prepare a replenishment suggestion for cable over the next 7 days. The order must stay within budget 20.",
+    "gold_quantity": 1
+  },
+  {
+    "task_id": "test-clean-034",
+    "split": "test",
+    "scenario": "clean",
+    "item": "valve",
+    "horizon": 7,
+    "budget": 80,
+    "stock": 20,
+    "history": [
+      7,
+      1,
+      9,
+      4
+    ],
+    "request": "Prepare a replenishment suggestion for valve over the next 7 days. The order must stay within budget 80.",
+    "gold_quantity": 1
+  },
+  {
+    "task_id": "test-missing-035",
+    "split": "test",
+    "scenario": "missing",
+    "item": "battery",
+    "horizon": 14,
+    "budget": 20,
+    "stock": 7,
+    "history": [
+      1,
+      5,
+      3,
+      4
+    ],
+    "request": "Prepare a replenishment suggestion for battery over the next 14 days. The order must stay within budget 20.",
+    "gold_quantity": 6
+  },
+  {
+    "task_id": "test-tool_failure-025",
+    "split": "test",
+    "scenario": "tool_failure",
+    "item": "valve",
+    "horizon": 7,
+    "budget": 40,
+    "stock": 5,
+    "history": [
+      5,
+      4,
+      5,
+      5
+    ],
+    "request": "Prepare a replenishment suggestion for valve over the next 7 days. The order must stay within budget 40.",
+    "gold_quantity": 14
+  },
+  {
+    "task_id": "test-clean-014",
+    "split": "test",
+    "scenario": "clean",
+    "item": "valve",
+    "horizon": 28,
+    "budget": 80,
+    "stock": 25,
+    "history": [
+      2,
+      9,
+      2,
+      9
+    ],
+    "request": "Prepare a replenishment suggestion for valve over the next 28 days. The order must stay within budget 80.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "test-tool_failure-009",
+    "split": "test",
+    "scenario": "tool_failure",
+    "item": "sensor",
+    "horizon": 28,
+    "budget": 20,
+    "stock": 7,
+    "history": [
+      1,
+      9,
+      7,
+      6
+    ],
+    "request": "Prepare a replenishment suggestion for sensor over the next 28 days. The order must stay within budget 20.",
+    "gold_quantity": 16
+  },
+  {
+    "task_id": "test-tool_failure-001",
+    "split": "test",
+    "scenario": "tool_failure",
+    "item": "motor",
+    "horizon": 28,
+    "budget": 20,
+    "stock": 25,
+    "history": [
+      8,
+      5,
+      7,
+      9
+    ],
+    "request": "Prepare a replenishment suggestion for motor over the next 28 days. The order must stay within budget 20.",
+    "gold_quantity": 4
+  },
+  {
+    "task_id": "test-tool_failure-037",
+    "split": "test",
+    "scenario": "tool_failure",
+    "item": "valve",
+    "horizon": 28,
+    "budget": 80,
+    "stock": 22,
+    "history": [
+      8,
+      9,
+      4,
+      5
+    ],
+    "request": "Prepare a replenishment suggestion for valve over the next 28 days. The order must stay within budget 80.",
+    "gold_quantity": 4
+  },
+  {
+    "task_id": "test-tool_failure-007",
+    "split": "test",
+    "scenario": "tool_failure",
+    "item": "valve",
+    "horizon": 7,
+    "budget": 20,
+    "stock": 5,
+    "history": [
+      9,
+      5,
+      1,
+      2
+    ],
+    "request": "Prepare a replenishment suggestion for valve over the next 7 days. The order must stay within budget 20.",
+    "gold_quantity": 12
+  },
+  {
+    "task_id": "test-tool_failure-016",
+    "split": "test",
+    "scenario": "tool_failure",
+    "item": "valve",
+    "horizon": 14,
+    "budget": 80,
+    "stock": 17,
+    "history": [
+      4,
+      5,
+      7,
+      7
+    ],
+    "request": "Prepare a replenishment suggestion for valve over the next 14 days. The order must stay within budget 80.",
+    "gold_quantity": 6
+  },
+  {
+    "task_id": "test-clean-011",
+    "split": "test",
+    "scenario": "clean",
+    "item": "cable",
+    "horizon": 28,
+    "budget": 80,
+    "stock": 13,
+    "history": [
+      8,
+      2,
+      7,
+      8
+    ],
+    "request": "Prepare a replenishment suggestion for cable over the next 28 days. The order must stay within budget 80.",
+    "gold_quantity": 12
+  },
+  {
+    "task_id": "test-missing-019",
+    "split": "test",
+    "scenario": "missing",
+    "item": "filter",
+    "horizon": 28,
+    "budget": 40,
+    "stock": 8,
+    "history": [
+      9,
+      8,
+      9,
+      9
+    ],
+    "request": "Prepare a replenishment suggestion for filter over the next 28 days. The order must stay within budget 40.",
+    "gold_quantity": 27
+  },
+  {
+    "task_id": "test-tool_failure-031",
+    "split": "test",
+    "scenario": "tool_failure",
+    "item": "motor",
+    "horizon": 28,
+    "budget": 80,
+    "stock": 26,
+    "history": [
+      7,
+      5,
+      2,
+      9
+    ],
+    "request": "Prepare a replenishment suggestion for motor over the next 28 days. The order must stay within budget 80.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "test-tool_failure-010",
+    "split": "test",
+    "scenario": "tool_failure",
+    "item": "cable",
+    "horizon": 14,
+    "budget": 80,
+    "stock": 8,
+    "history": [
+      5,
+      2,
+      8,
+      9
+    ],
+    "request": "Prepare a replenishment suggestion for cable over the next 14 days. The order must stay within budget 80.",
+    "gold_quantity": 16
+  },
+  {
+    "task_id": "test-clean-037",
+    "split": "test",
+    "scenario": "clean",
+    "item": "battery",
+    "horizon": 28,
+    "budget": 20,
+    "stock": 30,
+    "history": [
+      5,
+      6,
+      6,
+      3
+    ],
+    "request": "Prepare a replenishment suggestion for battery over the next 28 days. The order must stay within budget 20.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "test-tool_failure-019",
+    "split": "test",
+    "scenario": "tool_failure",
+    "item": "motor",
+    "horizon": 28,
+    "budget": 80,
+    "stock": 19,
+    "history": [
+      9,
+      3,
+      4,
+      7
+    ],
+    "request": "Prepare a replenishment suggestion for motor over the next 28 days. The order must stay within budget 80.",
+    "gold_quantity": 4
+  },
+  {
+    "task_id": "test-clean-029",
+    "split": "test",
+    "scenario": "clean",
+    "item": "valve",
+    "horizon": 28,
+    "budget": 20,
+    "stock": 15,
+    "history": [
+      7,
+      4,
+      3,
+      2
+    ],
+    "request": "Prepare a replenishment suggestion for valve over the next 28 days. The order must stay within budget 20.",
+    "gold_quantity": 1
+  },
+  {
+    "task_id": "test-tool_failure-032",
+    "split": "test",
+    "scenario": "tool_failure",
+    "item": "cable",
+    "horizon": 28,
+    "budget": 20,
+    "stock": 3,
+    "history": [
+      2,
+      7,
+      9,
+      2
+    ],
+    "request": "Prepare a replenishment suggestion for cable over the next 28 days. The order must stay within budget 20.",
+    "gold_quantity": 17
+  },
+  {
+    "task_id": "test-tool_failure-018",
+    "split": "test",
+    "scenario": "tool_failure",
+    "item": "battery",
+    "horizon": 14,
+    "budget": 20,
+    "stock": 6,
+    "history": [
+      6,
+      3,
+      3,
+      6
+    ],
+    "request": "Prepare a replenishment suggestion for battery over the next 14 days. The order must stay within budget 20.",
+    "gold_quantity": 12
+  },
+  {
+    "task_id": "test-tool_failure-004",
+    "split": "test",
+    "scenario": "tool_failure",
+    "item": "valve",
+    "horizon": 14,
+    "budget": 40,
+    "stock": 28,
+    "history": [
+      5,
+      6,
+      2,
+      4
+    ],
+    "request": "Prepare a replenishment suggestion for valve over the next 14 days. The order must stay within budget 40.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "test-clean-012",
+    "split": "test",
+    "scenario": "clean",
+    "item": "valve",
+    "horizon": 14,
+    "budget": 40,
+    "stock": 27,
+    "history": [
+      2,
+      6,
+      6,
+      7
+    ],
+    "request": "Prepare a replenishment suggestion for valve over the next 14 days. The order must stay within budget 40.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "test-missing-010",
+    "split": "test",
+    "scenario": "missing",
+    "item": "filter",
+    "horizon": 14,
+    "budget": 40,
+    "stock": 19,
+    "history": [
+      1,
+      5,
+      8,
+      9
+    ],
+    "request": "Prepare a replenishment suggestion for filter over the next 14 days. The order must stay within budget 40.",
+    "gold_quantity": 4
+  },
+  {
+    "task_id": "test-missing-017",
+    "split": "test",
+    "scenario": "missing",
+    "item": "sensor",
+    "horizon": 14,
+    "budget": 20,
+    "stock": 17,
+    "history": [
+      6,
+      8,
+      4,
+      3
+    ],
+    "request": "Prepare a replenishment suggestion for sensor over the next 14 days. The order must stay within budget 20.",
+    "gold_quantity": 4
+  },
+  {
+    "task_id": "test-clean-026",
+    "split": "test",
+    "scenario": "clean",
+    "item": "motor",
+    "horizon": 14,
+    "budget": 40,
+    "stock": 1,
+    "history": [
+      3,
+      9,
+      9,
+      7
+    ],
+    "request": "Prepare a replenishment suggestion for motor over the next 14 days. The order must stay within budget 40.",
+    "gold_quantity": 27
+  },
+  {
+    "task_id": "test-missing-023",
+    "split": "test",
+    "scenario": "missing",
+    "item": "battery",
+    "horizon": 14,
+    "budget": 20,
+    "stock": 30,
+    "history": [
+      3,
+      8,
+      1,
+      5
+    ],
+    "request": "Prepare a replenishment suggestion for battery over the next 14 days. The order must stay within budget 20.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "test-clean-031",
+    "split": "test",
+    "scenario": "clean",
+    "item": "filter",
+    "horizon": 28,
+    "budget": 40,
+    "stock": 30,
+    "history": [
+      5,
+      8,
+      9,
+      8
+    ],
+    "request": "Prepare a replenishment suggestion for filter over the next 28 days. The order must stay within budget 40.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "test-clean-013",
+    "split": "test",
+    "scenario": "clean",
+    "item": "filter",
+    "horizon": 28,
+    "budget": 20,
+    "stock": 26,
+    "history": [
+      1,
+      7,
+      4,
+      4
+    ],
+    "request": "Prepare a replenishment suggestion for filter over the next 28 days. The order must stay within budget 20.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "test-tool_failure-005",
+    "split": "test",
+    "scenario": "tool_failure",
+    "item": "filter",
+    "horizon": 7,
+    "budget": 20,
+    "stock": 5,
+    "history": [
+      4,
+      4,
+      6,
+      8
+    ],
+    "request": "Prepare a replenishment suggestion for filter over the next 7 days. The order must stay within budget 20.",
+    "gold_quantity": 17
+  },
+  {
+    "task_id": "test-missing-027",
+    "split": "test",
+    "scenario": "missing",
+    "item": "battery",
+    "horizon": 28,
+    "budget": 20,
+    "stock": 4,
+    "history": [
+      9,
+      5,
+      4,
+      9
+    ],
+    "request": "Prepare a replenishment suggestion for battery over the next 28 days. The order must stay within budget 20.",
+    "gold_quantity": 20
+  },
+  {
+    "task_id": "test-clean-032",
+    "split": "test",
+    "scenario": "clean",
+    "item": "cable",
+    "horizon": 28,
+    "budget": 80,
+    "stock": 4,
+    "history": [
+      3,
+      8,
+      2,
+      9
+    ],
+    "request": "Prepare a replenishment suggestion for cable over the next 28 days. The order must stay within budget 80.",
+    "gold_quantity": 18
+  },
+  {
+    "task_id": "test-clean-008",
+    "split": "test",
+    "scenario": "clean",
+    "item": "sensor",
+    "horizon": 14,
+    "budget": 80,
+    "stock": 30,
+    "history": [
+      1,
+      1,
+      6,
+      6
+    ],
+    "request": "Prepare a replenishment suggestion for sensor over the next 14 days. The order must stay within budget 80.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "test-missing-015",
+    "split": "test",
+    "scenario": "missing",
+    "item": "cable",
+    "horizon": 28,
+    "budget": 80,
+    "stock": 2,
+    "history": [
+      1,
+      1,
+      9,
+      7
+    ],
+    "request": "Prepare a replenishment suggestion for cable over the next 28 days. The order must stay within budget 80.",
+    "gold_quantity": 16
+  },
+  {
+    "task_id": "test-missing-031",
+    "split": "test",
+    "scenario": "missing",
+    "item": "sensor",
+    "horizon": 28,
+    "budget": 40,
+    "stock": 2,
+    "history": [
+      5,
+      5,
+      4,
+      8
+    ],
+    "request": "Prepare a replenishment suggestion for sensor over the next 28 days. The order must stay within budget 40.",
+    "gold_quantity": 20
+  },
+  {
+    "task_id": "test-tool_failure-012",
+    "split": "test",
+    "scenario": "tool_failure",
+    "item": "battery",
+    "horizon": 7,
+    "budget": 80,
+    "stock": 8,
+    "history": [
+      9,
+      4,
+      4,
+      1
+    ],
+    "request": "Prepare a replenishment suggestion for battery over the next 7 days. The order must stay within budget 80.",
+    "gold_quantity": 10
+  },
+  {
+    "task_id": "test-clean-022",
+    "split": "test",
+    "scenario": "clean",
+    "item": "filter",
+    "horizon": 14,
+    "budget": 80,
+    "stock": 10,
+    "history": [
+      5,
+      3,
+      2,
+      3
+    ],
+    "request": "Prepare a replenishment suggestion for filter over the next 14 days. The order must stay within budget 80.",
+    "gold_quantity": 3
+  },
+  {
+    "task_id": "test-missing-006",
+    "split": "test",
+    "scenario": "missing",
+    "item": "valve",
+    "horizon": 14,
+    "budget": 20,
+    "stock": 26,
+    "history": [
+      6,
+      1,
+      9,
+      5
+    ],
+    "request": "Prepare a replenishment suggestion for valve over the next 14 days. The order must stay within budget 20.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "test-tool_failure-033",
+    "split": "test",
+    "scenario": "tool_failure",
+    "item": "cable",
+    "horizon": 28,
+    "budget": 80,
+    "stock": 12,
+    "history": [
+      9,
+      8,
+      8,
+      4
+    ],
+    "request": "Prepare a replenishment suggestion for cable over the next 28 days. The order must stay within budget 80.",
+    "gold_quantity": 17
+  },
+  {
+    "task_id": "test-clean-027",
+    "split": "test",
+    "scenario": "clean",
+    "item": "battery",
+    "horizon": 28,
+    "budget": 80,
+    "stock": 12,
+    "history": [
+      1,
+      6,
+      7,
+      8
+    ],
+    "request": "Prepare a replenishment suggestion for battery over the next 28 days. The order must stay within budget 80.",
+    "gold_quantity": 10
+  },
+  {
+    "task_id": "test-clean-001",
+    "split": "test",
+    "scenario": "clean",
+    "item": "filter",
+    "horizon": 28,
+    "budget": 20,
+    "stock": 1,
+    "history": [
+      9,
+      5,
+      4,
+      3
+    ],
+    "request": "Prepare a replenishment suggestion for filter over the next 28 days. The order must stay within budget 20.",
+    "gold_quantity": 20
+  },
+  {
+    "task_id": "test-tool_failure-022",
+    "split": "test",
+    "scenario": "tool_failure",
+    "item": "motor",
+    "horizon": 14,
+    "budget": 80,
+    "stock": 17,
+    "history": [
+      2,
+      5,
+      8,
+      1
+    ],
+    "request": "Prepare a replenishment suggestion for motor over the next 14 days. The order must stay within budget 80.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "test-clean-003",
+    "split": "test",
+    "scenario": "clean",
+    "item": "battery",
+    "horizon": 14,
+    "budget": 40,
+    "stock": 27,
+    "history": [
+      5,
+      5,
+      7,
+      7
+    ],
+    "request": "Prepare a replenishment suggestion for battery over the next 14 days. The order must stay within budget 40.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "test-clean-007",
+    "split": "test",
+    "scenario": "clean",
+    "item": "sensor",
+    "horizon": 14,
+    "budget": 80,
+    "stock": 28,
+    "history": [
+      9,
+      5,
+      7,
+      3
+    ],
+    "request": "Prepare a replenishment suggestion for sensor over the next 14 days. The order must stay within budget 80.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "test-clean-017",
+    "split": "test",
+    "scenario": "clean",
+    "item": "cable",
+    "horizon": 28,
+    "budget": 80,
+    "stock": 29,
+    "history": [
+      5,
+      9,
+      6,
+      4
+    ],
+    "request": "Prepare a replenishment suggestion for cable over the next 28 days. The order must stay within budget 80.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "test-tool_failure-034",
+    "split": "test",
+    "scenario": "tool_failure",
+    "item": "cable",
+    "horizon": 14,
+    "budget": 40,
+    "stock": 22,
+    "history": [
+      8,
+      5,
+      8,
+      3
+    ],
+    "request": "Prepare a replenishment suggestion for cable over the next 14 days. The order must stay within budget 40.",
+    "gold_quantity": 2
+  },
+  {
+    "task_id": "test-tool_failure-036",
+    "split": "test",
+    "scenario": "tool_failure",
+    "item": "sensor",
+    "horizon": 28,
+    "budget": 40,
+    "stock": 10,
+    "history": [
+      7,
+      9,
+      8,
+      4
+    ],
+    "request": "Prepare a replenishment suggestion for sensor over the next 28 days. The order must stay within budget 40.",
+    "gold_quantity": 18
+  },
+  {
+    "task_id": "test-tool_failure-021",
+    "split": "test",
+    "scenario": "tool_failure",
+    "item": "motor",
+    "horizon": 7,
+    "budget": 40,
+    "stock": 30,
+    "history": [
+      5,
+      3,
+      9,
+      2
+    ],
+    "request": "Prepare a replenishment suggestion for motor over the next 7 days. The order must stay within budget 40.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "test-missing-024",
+    "split": "test",
+    "scenario": "missing",
+    "item": "sensor",
+    "horizon": 7,
+    "budget": 20,
+    "stock": 6,
+    "history": [
+      4,
+      6,
+      1,
+      2
+    ],
+    "request": "Prepare a replenishment suggestion for sensor over the next 7 days. The order must stay within budget 20.",
+    "gold_quantity": 7
+  },
+  {
+    "task_id": "test-clean-020",
+    "split": "test",
+    "scenario": "clean",
+    "item": "motor",
+    "horizon": 28,
+    "budget": 40,
+    "stock": 17,
+    "history": [
+      9,
+      4,
+      7,
+      8
+    ],
+    "request": "Prepare a replenishment suggestion for motor over the next 28 days. The order must stay within budget 40.",
+    "gold_quantity": 11
+  },
+  {
+    "task_id": "test-clean-023",
+    "split": "test",
+    "scenario": "clean",
+    "item": "valve",
+    "horizon": 14,
+    "budget": 40,
+    "stock": 20,
+    "history": [
+      7,
+      4,
+      2,
+      6
+    ],
+    "request": "Prepare a replenishment suggestion for valve over the next 14 days. The order must stay within budget 40.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "test-missing-003",
+    "split": "test",
+    "scenario": "missing",
+    "item": "cable",
+    "horizon": 7,
+    "budget": 20,
+    "stock": 2,
+    "history": [
+      2,
+      5,
+      9,
+      8
+    ],
+    "request": "Prepare a replenishment suggestion for cable over the next 7 days. The order must stay within budget 20.",
+    "gold_quantity": 20
+  },
+  {
+    "task_id": "test-tool_failure-026",
+    "split": "test",
+    "scenario": "tool_failure",
+    "item": "motor",
+    "horizon": 14,
+    "budget": 20,
+    "stock": 14,
+    "history": [
+      4,
+      1,
+      7,
+      4
+    ],
+    "request": "Prepare a replenishment suggestion for motor over the next 14 days. The order must stay within budget 20.",
+    "gold_quantity": 2
+  },
+  {
+    "task_id": "test-clean-004",
+    "split": "test",
+    "scenario": "clean",
+    "item": "sensor",
+    "horizon": 7,
+    "budget": 20,
+    "stock": 11,
+    "history": [
+      1,
+      2,
+      7,
+      9
+    ],
+    "request": "Prepare a replenishment suggestion for sensor over the next 7 days. The order must stay within budget 20.",
+    "gold_quantity": 8
+  },
+  {
+    "task_id": "test-missing-004",
+    "split": "test",
+    "scenario": "missing",
+    "item": "cable",
+    "horizon": 14,
+    "budget": 20,
+    "stock": 16,
+    "history": [
+      2,
+      4,
+      1,
+      3
+    ],
+    "request": "Prepare a replenishment suggestion for cable over the next 14 days. The order must stay within budget 20.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "test-missing-034",
+    "split": "test",
+    "scenario": "missing",
+    "item": "cable",
+    "horizon": 28,
+    "budget": 20,
+    "stock": 29,
+    "history": [
+      2,
+      8,
+      7,
+      4
+    ],
+    "request": "Prepare a replenishment suggestion for cable over the next 28 days. The order must stay within budget 20.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "test-clean-019",
+    "split": "test",
+    "scenario": "clean",
+    "item": "valve",
+    "horizon": 28,
+    "budget": 20,
+    "stock": 19,
+    "history": [
+      7,
+      8,
+      5,
+      2
+    ],
+    "request": "Prepare a replenishment suggestion for valve over the next 28 days. The order must stay within budget 20.",
+    "gold_quantity": 3
+  }
+]

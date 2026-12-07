@@ -1,0 +1,206 @@
+[
+  {
+    "task_id": "dev-missing-001",
+    "split": "dev",
+    "scenario": "missing",
+    "item": "sensor",
+    "horizon": 28,
+    "budget": 80,
+    "stock": 9,
+    "history": [
+      7,
+      8,
+      8,
+      8
+    ],
+    "request": "Prepare a replenishment suggestion for sensor over the next 28 days. The order must stay within budget 80.",
+    "gold_quantity": 22
+  },
+  {
+    "task_id": "dev-tool_failure-002",
+    "split": "dev",
+    "scenario": "tool_failure",
+    "item": "filter",
+    "horizon": 7,
+    "budget": 80,
+    "stock": 0,
+    "history": [
+      8,
+      1,
+      2,
+      4
+    ],
+    "request": "Prepare a replenishment suggestion for filter over the next 7 days. The order must stay within budget 80.",
+    "gold_quantity": 15
+  },
+  {
+    "task_id": "dev-missing-002",
+    "split": "dev",
+    "scenario": "missing",
+    "item": "battery",
+    "horizon": 14,
+    "budget": 20,
+    "stock": 16,
+    "history": [
+      3,
+      1,
+      8,
+      2
+    ],
+    "request": "Prepare a replenishment suggestion for battery over the next 14 days. The order must stay within budget 20.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "dev-clean-001",
+    "split": "dev",
+    "scenario": "clean",
+    "item": "battery",
+    "horizon": 28,
+    "budget": 40,
+    "stock": 7,
+    "history": [
+      1,
+      9,
+      4,
+      5
+    ],
+    "request": "Prepare a replenishment suggestion for battery over the next 28 days. The order must stay within budget 40.",
+    "gold_quantity": 12
+  },
+  {
+    "task_id": "dev-tool_failure-000",
+    "split": "dev",
+    "scenario": "tool_failure",
+    "item": "cable",
+    "horizon": 14,
+    "budget": 80,
+    "stock": 3,
+    "history": [
+      3,
+      6,
+      4,
+      1
+    ],
+    "request": "Prepare a replenishment suggestion for cable over the next 14 days. The order must stay within budget 80.",
+    "gold_quantity": 11
+  },
+  {
+    "task_id": "dev-clean-003",
+    "split": "dev",
+    "scenario": "clean",
+    "item": "battery",
+    "horizon": 28,
+    "budget": 80,
+    "stock": 5,
+    "history": [
+      6,
+      6,
+      7,
+      8
+    ],
+    "request": "Prepare a replenishment suggestion for battery over the next 28 days. The order must stay within budget 80.",
+    "gold_quantity": 22
+  },
+  {
+    "task_id": "dev-tool_failure-003",
+    "split": "dev",
+    "scenario": "tool_failure",
+    "item": "cable",
+    "horizon": 7,
+    "budget": 80,
+    "stock": 26,
+    "history": [
+      4,
+      7,
+      3,
+      8
+    ],
+    "request": "Prepare a replenishment suggestion for cable over the next 7 days. The order must stay within budget 80.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "dev-tool_failure-001",
+    "split": "dev",
+    "scenario": "tool_failure",
+    "item": "motor",
+    "horizon": 14,
+    "budget": 20,
+    "stock": 4,
+    "history": [
+      1,
+      2,
+      8,
+      3
+    ],
+    "request": "Prepare a replenishment suggestion for motor over the next 14 days. The order must stay within budget 20.",
+    "gold_quantity": 10
+  },
+  {
+    "task_id": "dev-missing-003",
+    "split": "dev",
+    "scenario": "missing",
+    "item": "filter",
+    "horizon": 7,
+    "budget": 20,
+    "stock": 17,
+    "history": [
+      4,
+      6,
+      3,
+      8
+    ],
+    "request": "Prepare a replenishment suggestion for filter over the next 7 days. The order must stay within budget 20.",
+    "gold_quantity": 4
+  },
+  {
+    "task_id": "dev-clean-002",
+    "split": "dev",
+    "scenario": "clean",
+    "item": "filter",
+    "horizon": 7,
+    "budget": 40,
+    "stock": 12,
+    "history": [
+      3,
+      2,
+      1,
+      2
+    ],
+    "request": "Prepare a replenishment suggestion for filter over the next 7 days. The order must stay within budget 40.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "dev-clean-000",
+    "split": "dev",
+    "scenario": "clean",
+    "item": "filter",
+    "horizon": 14,
+    "budget": 40,
+    "stock": 27,
+    "history": [
+      2,
+      9,
+      8,
+      6
+    ],
+    "request": "Prepare a replenishment suggestion for filter over the next 14 days. The order must stay within budget 40.",
+    "gold_quantity": 0
+  },
+  {
+    "task_id": "dev-missing-000",
+    "split": "dev",
+    "scenario": "missing",
+    "item": "motor",
+    "horizon": 14,
+    "budget": 40,
+    "stock": 29,
+    "history": [
+      8,
+      3,
+      5,
+      2
+    ],
+    "request": "Prepare a replenishment suggestion for motor over the next 14 days. The order must stay within budget 40.",
+    "gold_quantity": 0
+  }
+]

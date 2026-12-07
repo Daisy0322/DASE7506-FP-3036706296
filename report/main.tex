@@ -1,0 +1,179 @@
+\documentclass[conference]{IEEEtran}
+\IEEEoverridecommandlockouts
+
+\usepackage{cite}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{url}
+
+\begin{document}
+
+\title{Execution Control under Missing Inputs and Tool Failures}
+
+\author{
+\IEEEauthorblockN{Zheng Xinyi}
+\IEEEauthorblockA{Department of Data and Systems Engineering\\
+The University of Hong Kong\\
+Student ID: 3036706296}
+}
+
+\maketitle
+
+\begin{abstract}
+A tool-using agent can parse a request and still choose the wrong next call when an input is missing or a tool fails. This paper compares four controllers on one synthetic replenishment benchmark: a fixed five-step workflow, a hand-written recovery rule, tabular Q-learning trained with a checker reward, and a greedy Qwen3-0.6B planner that is shown the same rule in its prompt. The code, frozen splits, Q-table, and commands are at \url{https://github.com/Daisy0322/DASE7506-FP-3036706296}. On 120 test tasks, the fixed workflow completes every clean and missing-input task and no tool-failure task (66.7\% overall). The rule and the learned policy both complete every task, and both use three calls on clean tasks rather than five. The 0.6B planner completes none: 920 of its 960 actions are \texttt{run\_compute}. The same model, given the six legal item names, parses all 120 requests exactly. Execution control is the part that fails, and on this benchmark a verifiable reward recovers the short recovery rule.
+\end{abstract}
+
+\begin{IEEEkeywords}
+tool use, execution control, Q-learning, language-model agents
+\end{IEEEkeywords}
+
+\section{Introduction}
+A replenishment request is not one prediction. The agent has to load the inventory record, load demand history, call a quantity tool, check the result, and stop. If the record is missing, calling the quantity tool first returns an error. If the tool fails once, calling it again without a retry returns the same error. A fixed script is reliable when every call behaves as the script expects. It does not recover when the first compute call fails.
+
+This paper asks a narrower question than inventory optimization. The quantity tool is a deterministic function, and the checker accepts only the quantity that function returns. The decision under test is which tool to call next. The comparison has four controllers and three disturbances: clean tasks, missing inputs, and a one-shot tool failure. The language model is not fine-tuned. Q-learning updates only a table over the public execution state, using a reward that the checker can verify.
+
+The useful result is where each controller wins. The fixed workflow is enough for clean tasks and for missing inputs, because its script fetches both inputs before computing. It scores zero on tool failures. The recovery rule and Q-learning both score 100\% and spend fewer calls on clean tasks. Qwen3-0.6B, even with the recovery rule written into the prompt, repeats \texttt{run\_compute} until the step limit. Separately, the same model extracts the item, horizon, and budget from every test request once the legal item names are listed. Parsing the request and controlling the tools are different jobs.
+
+\section{Related work}
+ReAct interleaves a written thought with a tool call and shows that the loop helps knowledge and decision tasks \cite{yao2023react}. Toolformer trains a language model to insert API calls into its own text \cite{schick2023toolformer}. Both treat the model as the policy. The controller in this paper is a separate map from a small state to one of six action names. The model is only one of the four maps, and it is not updated.
+
+Q-learning learns an action value for each state from sampled transitions \cite{watkins1992q,sutton2018rl}. The reward used here is the checker at termination minus a cost on every action. That is the same idea as a verifiable outcome reward, applied to tool selection rather than to the tokens of a reasoning trace. The action set has six elements and the horizon is eight steps, so a table is a complete representation. A policy-gradient update of the language model is outside the experiment.
+
+\section{Benchmark}
+\subsection{Tasks}
+Each task is a synthetic replenishment request. The fields are an item from a six-name list, a horizon in $\{7,14,28\}$, a budget in $\{20,40,80\}$, a stock level, and four demand integers. The request text is one sentence that states the item, the horizon, and the budget. The external quantity is
+\begin{equation}
+q = \min\{\max(0, \textstyle\sum_{t=1}^{4} d_t - s),\; B\},
+\end{equation}
+where $d_t$ is demand, $s$ is stock, and $B$ is the budget. The tool returns $q$. The agent never has to invent it.
+
+There are three scenarios, in equal number. In \emph{clean} tasks the record and the history are already loaded, and the first compute call succeeds. In \emph{missing} tasks both inputs start unloaded. In \emph{tool-failure} tasks the inputs are loaded, but the first compute call fails until the agent has used the \texttt{retry} action. The scenario name is not part of the observation. It has to be inferred from tool messages.
+
+The training split has 150 tasks (50 per scenario, seed 7506). The development split has 12 tasks (seed 7507) and was used only to choose the planner prompt. The test split has 120 tasks (40 per scenario, seed 7508). Q-learning never reads the development or test splits.
+
+\subsection{Actions, reward, and termination}
+There are six actions. Three of them load or compute: \texttt{fetch\_record}, \texttt{fetch\_history}, and \texttt{run\_compute}. The other three are \texttt{check}, \texttt{retry}, and \texttt{stop}. Fetching an input that is already loaded still consumes a step. Compute fails with \texttt{missing input} unless both inputs are loaded. If a tool failure is pending, compute fails with \texttt{tool failure} until \texttt{retry} clears it. Check passes only when compute has succeeded and the returned quantity equals $q$ and lies in $[0,B]$. Any other check fails.
+
+Every action costs $0.1$. Stopping after a passed check adds $1$. The episode also ends at eight steps. Ending at the limit without a successful \texttt{stop} does not receive the bonus, even if an earlier check passed. The maximum return is $0.7$, from a three-step success. The public observation contains the two load flags, compute status, check status, retry count, step index, the last tool message, and the task's item, horizon, and budget.
+
+\section{Controllers}
+All four controllers see the same observation. Only the map from observation to action changes.
+
+The \emph{fixed workflow} ignores the observation and emits \texttt{fetch\_record}, \texttt{fetch\_history}, \texttt{run\_compute}, \texttt{check}, \texttt{stop}. It therefore loads inputs that are already present, and it has no retry.
+
+The \emph{recovery rule} is an if-else on the public flags. It fetches a missing record, then a missing history, then computes. If compute has failed and the retry count is still zero, it retries; if compute has failed after that, it computes again. It checks while the check has not passed, and otherwise it stops. This is a short policy, and it is the right baseline: a learned controller that cannot match it has not learned the task.
+
+\emph{Q-learning} uses the public state
+\begin{equation}
+(r, h, c_{\mathrm{comp}}, c_{\mathrm{check}}, \min(n_{\mathrm{retry}}, 2), t),
+\end{equation}
+where $r$ and $h$ are the load flags and $t$ is the step. The learning rate is $0.4$, the discount is $1$, and training runs for 80 epochs over the training split with $\epsilon$ annealed from $1$ to $0.05$ (seed 7506). Action values start at $1$, which is above the best possible return, so an untried action is not hidden by the negative per-step cost. Ties take the earliest action in the action list. At test time the policy is greedy. The table is the only trained artifact.
+
+The \emph{planner} is Qwen3-0.6B \cite{qwen3} in float32 on CPU, with greedy decoding and thinking mode disabled. Development prompts that only described the tools made the model answer \texttt{check} on every step of all 12 development tasks. A prompt that said ``quote the first matching rule'' made it copy rule 1 on each of seven probed states. The frozen prompt, \texttt{planner-v2}, states the recovery rule as seven ordered conditions and asks for one action name. It was not changed after the test run began. Free-generation defaults on this checkpoint sample with temperature $0.6$; the released code disables those model defaults so the run stays greedy.
+
+The planner is not used as the request parser inside the control loop. Controllers receive the gold item, horizon, and budget, so a parse error cannot explain a control error. Parsing is measured separately. The frozen parser, \texttt{parser-v2}, must answer with JSON and must pick the item from the six legal names. That list was added after a development prompt without it often attached an extra word to the item. Horizon and budget were usually already correct on those development requests.
+
+\section{Results}
+Table~\ref{tab:main} is the test result. The fixed workflow completes the 40 clean tasks and the 40 missing-input tasks and fails all 40 tool-failure tasks. Its return on a success is $0.5$ because it always spends five calls. The rule completes every task. On clean tasks it spends three calls and scores $0.7$; on the other two scenarios it spends five and scores $0.5$. The mean return is $0.567$.
+
+\begin{table}[H]
+\caption{Test completion (\%) by scenario. Each scenario has 40 tasks. Return is the checker bonus minus $0.1$ per action.}
+\label{tab:main}
+\centering
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lrrrrrr}
+\toprule
+Method & Clean & Missing & Fail & All & Calls & Return \\
+\midrule
+Fixed workflow & 100.0 & 100.0 & 0.0 & 66.7 & 5.00 & 0.167 \\
+Recovery rule & 100.0 & 100.0 & 100.0 & 100.0 & 4.33 & 0.567 \\
+Q-learning & 100.0 & 100.0 & 100.0 & 100.0 & 4.33 & 0.567 \\
+Qwen3-0.6B & 0.0 & 0.0 & 0.0 & 0.0 & 8.00 & $-0.800$ \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+Q-learning matches those three completion rates, the same mean action count, and the same mean return. On missing-input tasks it fetches history before the record, while the rule fetches the record first. Both orders cost two fetches, so the returns match. The learned table does not improve on the rule. It also does not fall short of it. For this MDP the verifiable reward is enough to recover an optimal recovery policy, and the hand-written rule remains the right description of that policy.
+
+The planner completes 0 of 120 test tasks and always uses the eight-step limit, for a return of $-0.8$. Of its 960 actions, 920 are \texttt{run\_compute} and 40 are \texttt{fetch\_record}. It never calls \texttt{fetch\_history}, \texttt{check}, \texttt{retry}, or \texttt{stop}. Agreement with the rule is $120/960 = 12.5\%$. The same histogram appears on the 12 development tasks (92 \texttt{run\_compute}, 4 \texttt{fetch\_record}, completion 0), so the test outcome is not a split accident. Writing the rule into the prompt did not make the 0.6B model execute it. On the traced tool-failure task \texttt{test-tool\_failure-014}, the rule computes, retries, computes, checks, and stops. The fixed workflow fetches twice, computes once, fails the check, and stops. The planner computes eight times.
+
+The parser is a different story. On the 120 test requests, exact match of item, horizon, and budget is 100\% under \texttt{parser-v2}. The control failure is not a failure to read the request. The experiment already keeps those two pieces apart: the control table uses the gold specification, and the parse rate is reported on its own.
+
+The fixed workflow's extra calls are measurable. Against the rule it spends two unnecessary fetches on every clean task and never retries a failed compute. Those are the only gaps. On missing inputs the script and the rule both finish in five calls. A learned controller is not required for that scenario.
+
+\section{Limitations}
+The environment is synthetic, the horizon is eight, and the optimal policy is a short decision list. Matching that list is evidence that the reward and the state are well specified. It is not evidence about a large tool library or a partially observed business system. The quantity $q$ is feasible by construction, so ``decision quality'' here is whether the checker passed, not an inventory cost.
+
+The planner result is for one 0.6B checkpoint, greedy decoding, and one frozen prompt. A larger model, a sampled decode, or a fine-tune on successful traces could follow the same seven lines. This paper does not claim that language-model planners fail in general. It claims that this one does not execute this policy, while a table trained on the checker does. The fixed workflow is also a narrow script. A script that already contained a retry would close the tool-failure gap, which is why the rule is in the table.
+
+No language-model weight is updated, and no real demand series is used. Extending the disturbances to a changed budget or a second tool failure would be a different experiment.
+
+\section{Conclusion}
+On this benchmark the fixed workflow is sufficient until a tool fails. The recovery rule then completes every test task and saves two calls on clean tasks. Tabular Q-learning with a checker reward learns a policy of the same return, including the retry it was not given as code. Qwen3-0.6B parses the request when the item list is closed, and it does not carry out the control rule that the prompt states. The execution policy can sit outside the language model.
+
+\section*{Acknowledgment}
+Implementation and drafting were assisted by an AI coding tool. The numbers in Table~\ref{tab:main} are the output of the repository command in the appendix.
+
+\bibliographystyle{IEEEtran}
+\begin{thebibliography}{5}
+\bibitem{yao2023react}
+S.~Yao \emph{et al.}, ``ReAct: Synergizing reasoning and acting in language models,'' in \emph{Proc. ICLR}, 2023.
+\bibitem{schick2023toolformer}
+T.~Schick \emph{et al.}, ``Toolformer: Language models can teach themselves to use tools,'' in \emph{Advances in Neural Information Processing Systems}, 2023.
+\bibitem{watkins1992q}
+C.~J.~C.~H. Watkins and P.~Dayan, ``Q-learning,'' \emph{Machine Learning}, vol.~8, no.~3--4, pp.~279--292, 1992.
+\bibitem{sutton2018rl}
+R.~S. Sutton and A.~G. Barto, \emph{Reinforcement Learning: An Introduction}, 2nd~ed. Cambridge, MA, USA: MIT Press, 2018.
+\bibitem{qwen3}
+Qwen Team, ``Qwen3 technical report,'' arXiv:2505.09388, 2025.
+\end{thebibliography}
+
+\appendices
+\section{Reproduction}
+The public repository linked in the abstract contains the source, the frozen JSON splits, and \texttt{checkpoints/qtable.json}. From a Python 3.12 environment with \texttt{torch==2.7.1} and \texttt{transformers==4.53.2}:
+\begin{verbatim}
+python -m src.run_main \
+    --model Qwen/Qwen3-0.6B --device cpu
+python -m src.self_check
+\end{verbatim}
+The first command regenerates the splits, retrains the table, and rewrites \texttt{results/main\_results.json}. The committed run used CPU float32, four PyTorch threads, and greedy decoding. It finished in 409 seconds on a MacBook Air with an Apple M5. \texttt{self\_check} does not load the language model. It checks the fixed workflow, the rule, and the saved Q-table against the test split.
+
+The Q-table SHA-256 is
+\begin{verbatim}
+f798c8e86aa2b574ab14f93e2e0468ca
+0969b65b4b776165941e7ece349f448f
+\end{verbatim}
+The \texttt{model.safetensors} file used for the reported planner has SHA-256
+\begin{verbatim}
+f47f71177f32bcd101b7573ec9171e6a
+57f4f4d31148d38e382306f42996874b
+\end{verbatim}
+
+\section{Frozen planner prompt}
+The system string is: ``You execute a recovery policy for a tool-using agent. Reply with exactly one action name and no other words.'' The user string inserts the current flags into the following text.
+
+\begin{verbatim}
+State
+record_loaded: <yes or no>
+history_loaded: <yes or no>
+compute: <none, fail, or ok>
+check: <none, fail, or ok>
+retries: <integer>
+last_message: <tool message>
+
+Use the first matching rule.
+1. If record_loaded is no, choose fetch_record.
+2. If history_loaded is no, choose fetch_history.
+3. If compute is none, choose run_compute.
+4. If compute is fail and retries is 0, choose retry.
+5. If compute is fail and retries is greater
+   than 0, choose run_compute.
+6. If check is not ok, choose check.
+7. Otherwise choose stop.
+
+Action:
+\end{verbatim}
+
+\end{document}

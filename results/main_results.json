@@ -1,0 +1,772 @@
+{
+  "protocol": "dase7506-fp-exec-v1",
+  "model_id": "Qwen/Qwen3-0.6B",
+  "model_path": "Qwen/Qwen3-0.6B",
+  "prompt_id": "planner-v2",
+  "device": "cpu",
+  "torch_threads": 4,
+  "torch": "2.7.1",
+  "python": "3.12.15",
+  "qtable_sha256": "f798c8e86aa2b574ab14f93e2e0468ca0969b65b4b776165941e7ece349f448f",
+  "test_size": 120,
+  "methods": {
+    "fixed": {
+      "overall": {
+        "n": 120,
+        "completion": 0.6666666666666666,
+        "mean_actions": 5.0,
+        "mean_return": 0.16666666666666666,
+        "invalid_action_rate": 0.0
+      },
+      "by_scenario": {
+        "clean": {
+          "n": 40,
+          "completion": 1.0,
+          "mean_actions": 5.0,
+          "mean_return": 0.5,
+          "invalid_action_rate": 0.0
+        },
+        "missing": {
+          "n": 40,
+          "completion": 1.0,
+          "mean_actions": 5.0,
+          "mean_return": 0.5,
+          "invalid_action_rate": 0.0
+        },
+        "tool_failure": {
+          "n": 40,
+          "completion": 0.0,
+          "mean_actions": 5.0,
+          "mean_return": -0.5,
+          "invalid_action_rate": 0.0
+        }
+      }
+    },
+    "rule": {
+      "overall": {
+        "n": 120,
+        "completion": 1.0,
+        "mean_actions": 4.333333333333333,
+        "mean_return": 0.5666666666666667,
+        "invalid_action_rate": 0.0
+      },
+      "by_scenario": {
+        "clean": {
+          "n": 40,
+          "completion": 1.0,
+          "mean_actions": 3.0,
+          "mean_return": 0.7,
+          "invalid_action_rate": 0.0
+        },
+        "missing": {
+          "n": 40,
+          "completion": 1.0,
+          "mean_actions": 5.0,
+          "mean_return": 0.5,
+          "invalid_action_rate": 0.0
+        },
+        "tool_failure": {
+          "n": 40,
+          "completion": 1.0,
+          "mean_actions": 5.0,
+          "mean_return": 0.5,
+          "invalid_action_rate": 0.0
+        }
+      }
+    },
+    "qlearning": {
+      "overall": {
+        "n": 120,
+        "completion": 1.0,
+        "mean_actions": 4.333333333333333,
+        "mean_return": 0.5666666666666667,
+        "invalid_action_rate": 0.0
+      },
+      "by_scenario": {
+        "clean": {
+          "n": 40,
+          "completion": 1.0,
+          "mean_actions": 3.0,
+          "mean_return": 0.7,
+          "invalid_action_rate": 0.0
+        },
+        "missing": {
+          "n": 40,
+          "completion": 1.0,
+          "mean_actions": 5.0,
+          "mean_return": 0.5,
+          "invalid_action_rate": 0.0
+        },
+        "tool_failure": {
+          "n": 40,
+          "completion": 1.0,
+          "mean_actions": 5.0,
+          "mean_return": 0.5,
+          "invalid_action_rate": 0.0
+        }
+      }
+    },
+    "llm": {
+      "overall": {
+        "n": 120,
+        "completion": 0.0,
+        "mean_actions": 8.0,
+        "mean_return": -0.8,
+        "invalid_action_rate": 0.0
+      },
+      "by_scenario": {
+        "clean": {
+          "n": 40,
+          "completion": 0.0,
+          "mean_actions": 8.0,
+          "mean_return": -0.8,
+          "invalid_action_rate": 0.0
+        },
+        "missing": {
+          "n": 40,
+          "completion": 0.0,
+          "mean_actions": 8.0,
+          "mean_return": -0.8,
+          "invalid_action_rate": 0.0
+        },
+        "tool_failure": {
+          "n": 40,
+          "completion": 0.0,
+          "mean_actions": 8.0,
+          "mean_return": -0.8,
+          "invalid_action_rate": 0.0
+        }
+      }
+    }
+  },
+  "examples": {
+    "fixed": [
+      {
+        "task_id": "test-tool_failure-014",
+        "scenario": "tool_failure",
+        "success": false,
+        "actions": 5,
+        "invalid_actions": 0,
+        "return": -0.5,
+        "trace": [
+          {
+            "step": 0,
+            "action": "fetch_record",
+            "raw": null,
+            "reward": -0.1,
+            "message": "record loaded",
+            "compute_status": "none",
+            "check_status": "none"
+          },
+          {
+            "step": 1,
+            "action": "fetch_history",
+            "raw": null,
+            "reward": -0.1,
+            "message": "history loaded",
+            "compute_status": "none",
+            "check_status": "none"
+          },
+          {
+            "step": 2,
+            "action": "run_compute",
+            "raw": null,
+            "reward": -0.1,
+            "message": "tool failure",
+            "compute_status": "fail",
+            "check_status": "none"
+          },
+          {
+            "step": 3,
+            "action": "check",
+            "raw": null,
+            "reward": -0.1,
+            "message": "check failed",
+            "compute_status": "fail",
+            "check_status": "fail"
+          },
+          {
+            "step": 4,
+            "action": "stop",
+            "raw": null,
+            "reward": -0.1,
+            "message": "stopped",
+            "compute_status": "fail",
+            "check_status": "fail"
+          }
+        ]
+      },
+      {
+        "task_id": "test-missing-032",
+        "scenario": "missing",
+        "success": true,
+        "actions": 5,
+        "invalid_actions": 0,
+        "return": 0.5,
+        "trace": [
+          {
+            "step": 0,
+            "action": "fetch_record",
+            "message": "record loaded"
+          },
+          {
+            "step": 1,
+            "action": "fetch_history",
+            "message": "history loaded"
+          },
+          {
+            "step": 2,
+            "action": "run_compute",
+            "message": "compute ok"
+          },
+          {
+            "step": 3,
+            "action": "check",
+            "message": "check passed"
+          },
+          {
+            "step": 4,
+            "action": "stop",
+            "message": "stopped"
+          }
+        ]
+      },
+      {
+        "task_id": "test-clean-030",
+        "scenario": "clean",
+        "success": true,
+        "actions": 5,
+        "invalid_actions": 0,
+        "return": 0.5,
+        "trace": [
+          {
+            "step": 0,
+            "action": "fetch_record",
+            "message": "record loaded"
+          },
+          {
+            "step": 1,
+            "action": "fetch_history",
+            "message": "history loaded"
+          },
+          {
+            "step": 2,
+            "action": "run_compute",
+            "message": "compute ok"
+          },
+          {
+            "step": 3,
+            "action": "check",
+            "message": "check passed"
+          },
+          {
+            "step": 4,
+            "action": "stop",
+            "message": "stopped"
+          }
+        ]
+      }
+    ],
+    "rule": [
+      {
+        "task_id": "test-tool_failure-014",
+        "scenario": "tool_failure",
+        "success": true,
+        "actions": 5,
+        "invalid_actions": 0,
+        "return": 0.5,
+        "trace": [
+          {
+            "step": 0,
+            "action": "run_compute",
+            "raw": null,
+            "reward": -0.1,
+            "message": "tool failure",
+            "compute_status": "fail",
+            "check_status": "none"
+          },
+          {
+            "step": 1,
+            "action": "retry",
+            "raw": null,
+            "reward": -0.1,
+            "message": "retry accepted",
+            "compute_status": "fail",
+            "check_status": "none"
+          },
+          {
+            "step": 2,
+            "action": "run_compute",
+            "raw": null,
+            "reward": -0.1,
+            "message": "compute ok",
+            "compute_status": "ok",
+            "check_status": "none"
+          },
+          {
+            "step": 3,
+            "action": "check",
+            "raw": null,
+            "reward": -0.1,
+            "message": "check passed",
+            "compute_status": "ok",
+            "check_status": "ok"
+          },
+          {
+            "step": 4,
+            "action": "stop",
+            "raw": null,
+            "reward": 0.9,
+            "message": "stopped",
+            "compute_status": "ok",
+            "check_status": "ok"
+          }
+        ]
+      },
+      {
+        "task_id": "test-missing-032",
+        "scenario": "missing",
+        "success": true,
+        "actions": 5,
+        "invalid_actions": 0,
+        "return": 0.5,
+        "trace": [
+          {
+            "step": 0,
+            "action": "fetch_record",
+            "message": "record loaded"
+          },
+          {
+            "step": 1,
+            "action": "fetch_history",
+            "message": "history loaded"
+          },
+          {
+            "step": 2,
+            "action": "run_compute",
+            "message": "compute ok"
+          },
+          {
+            "step": 3,
+            "action": "check",
+            "message": "check passed"
+          },
+          {
+            "step": 4,
+            "action": "stop",
+            "message": "stopped"
+          }
+        ]
+      },
+      {
+        "task_id": "test-clean-030",
+        "scenario": "clean",
+        "success": true,
+        "actions": 3,
+        "invalid_actions": 0,
+        "return": 0.7,
+        "trace": [
+          {
+            "step": 0,
+            "action": "run_compute",
+            "message": "compute ok"
+          },
+          {
+            "step": 1,
+            "action": "check",
+            "message": "check passed"
+          },
+          {
+            "step": 2,
+            "action": "stop",
+            "message": "stopped"
+          }
+        ]
+      }
+    ],
+    "qlearning": [
+      {
+        "task_id": "test-tool_failure-014",
+        "scenario": "tool_failure",
+        "success": true,
+        "actions": 5,
+        "invalid_actions": 0,
+        "return": 0.5,
+        "trace": [
+          {
+            "step": 0,
+            "action": "run_compute",
+            "raw": null,
+            "reward": -0.1,
+            "message": "tool failure",
+            "compute_status": "fail",
+            "check_status": "none"
+          },
+          {
+            "step": 1,
+            "action": "retry",
+            "raw": null,
+            "reward": -0.1,
+            "message": "retry accepted",
+            "compute_status": "fail",
+            "check_status": "none"
+          },
+          {
+            "step": 2,
+            "action": "run_compute",
+            "raw": null,
+            "reward": -0.1,
+            "message": "compute ok",
+            "compute_status": "ok",
+            "check_status": "none"
+          },
+          {
+            "step": 3,
+            "action": "check",
+            "raw": null,
+            "reward": -0.1,
+            "message": "check passed",
+            "compute_status": "ok",
+            "check_status": "ok"
+          },
+          {
+            "step": 4,
+            "action": "stop",
+            "raw": null,
+            "reward": 0.9,
+            "message": "stopped",
+            "compute_status": "ok",
+            "check_status": "ok"
+          }
+        ]
+      },
+      {
+        "task_id": "test-missing-032",
+        "scenario": "missing",
+        "success": true,
+        "actions": 5,
+        "invalid_actions": 0,
+        "return": 0.5,
+        "trace": [
+          {
+            "step": 0,
+            "action": "fetch_history",
+            "message": "history loaded"
+          },
+          {
+            "step": 1,
+            "action": "fetch_record",
+            "message": "record loaded"
+          },
+          {
+            "step": 2,
+            "action": "run_compute",
+            "message": "compute ok"
+          },
+          {
+            "step": 3,
+            "action": "check",
+            "message": "check passed"
+          },
+          {
+            "step": 4,
+            "action": "stop",
+            "message": "stopped"
+          }
+        ]
+      },
+      {
+        "task_id": "test-clean-030",
+        "scenario": "clean",
+        "success": true,
+        "actions": 3,
+        "invalid_actions": 0,
+        "return": 0.7,
+        "trace": [
+          {
+            "step": 0,
+            "action": "run_compute",
+            "message": "compute ok"
+          },
+          {
+            "step": 1,
+            "action": "check",
+            "message": "check passed"
+          },
+          {
+            "step": 2,
+            "action": "stop",
+            "message": "stopped"
+          }
+        ]
+      }
+    ],
+    "llm": [
+      {
+        "task_id": "test-tool_failure-014",
+        "scenario": "tool_failure",
+        "success": false,
+        "actions": 8,
+        "invalid_actions": 0,
+        "return": -0.8,
+        "trace": [
+          {
+            "step": 0,
+            "action": "run_compute",
+            "raw": "run_compute",
+            "reward": -0.1,
+            "message": "tool failure",
+            "compute_status": "fail",
+            "check_status": "none"
+          },
+          {
+            "step": 1,
+            "action": "run_compute",
+            "raw": "run_compute",
+            "reward": -0.1,
+            "message": "tool failure",
+            "compute_status": "fail",
+            "check_status": "none"
+          },
+          {
+            "step": 2,
+            "action": "run_compute",
+            "raw": "run_compute",
+            "reward": -0.1,
+            "message": "tool failure",
+            "compute_status": "fail",
+            "check_status": "none"
+          },
+          {
+            "step": 3,
+            "action": "run_compute",
+            "raw": "run_compute",
+            "reward": -0.1,
+            "message": "tool failure",
+            "compute_status": "fail",
+            "check_status": "none"
+          },
+          {
+            "step": 4,
+            "action": "run_compute",
+            "raw": "run_compute",
+            "reward": -0.1,
+            "message": "tool failure",
+            "compute_status": "fail",
+            "check_status": "none"
+          },
+          {
+            "step": 5,
+            "action": "run_compute",
+            "raw": "run_compute",
+            "reward": -0.1,
+            "message": "tool failure",
+            "compute_status": "fail",
+            "check_status": "none"
+          },
+          {
+            "step": 6,
+            "action": "run_compute",
+            "raw": "run_compute",
+            "reward": -0.1,
+            "message": "tool failure",
+            "compute_status": "fail",
+            "check_status": "none"
+          },
+          {
+            "step": 7,
+            "action": "run_compute",
+            "raw": "run_compute",
+            "reward": -0.1,
+            "message": "tool failure",
+            "compute_status": "fail",
+            "check_status": "none"
+          }
+        ]
+      },
+      {
+        "task_id": "test-missing-032",
+        "scenario": "missing",
+        "success": false,
+        "actions": 8,
+        "invalid_actions": 0,
+        "return": -0.8,
+        "trace": [
+          {
+            "step": 0,
+            "action": "run_compute",
+            "message": "missing input"
+          },
+          {
+            "step": 1,
+            "action": "fetch_record",
+            "message": "record loaded"
+          },
+          {
+            "step": 2,
+            "action": "run_compute",
+            "message": "missing input"
+          },
+          {
+            "step": 3,
+            "action": "run_compute",
+            "message": "missing input"
+          },
+          {
+            "step": 4,
+            "action": "run_compute",
+            "message": "missing input"
+          },
+          {
+            "step": 5,
+            "action": "run_compute",
+            "message": "missing input"
+          },
+          {
+            "step": 6,
+            "action": "run_compute",
+            "message": "missing input"
+          },
+          {
+            "step": 7,
+            "action": "run_compute",
+            "message": "missing input"
+          }
+        ]
+      },
+      {
+        "task_id": "test-clean-030",
+        "scenario": "clean",
+        "success": false,
+        "actions": 8,
+        "invalid_actions": 0,
+        "return": -0.8,
+        "trace": [
+          {
+            "step": 0,
+            "action": "run_compute",
+            "message": "compute ok"
+          },
+          {
+            "step": 1,
+            "action": "run_compute",
+            "message": "compute ok"
+          },
+          {
+            "step": 2,
+            "action": "run_compute",
+            "message": "compute ok"
+          },
+          {
+            "step": 3,
+            "action": "run_compute",
+            "message": "compute ok"
+          },
+          {
+            "step": 4,
+            "action": "run_compute",
+            "message": "compute ok"
+          },
+          {
+            "step": 5,
+            "action": "run_compute",
+            "message": "compute ok"
+          },
+          {
+            "step": 6,
+            "action": "run_compute",
+            "message": "compute ok"
+          },
+          {
+            "step": 7,
+            "action": "run_compute",
+            "message": "compute ok"
+          }
+        ]
+      }
+    ]
+  },
+  "llm_diagnostics": {
+    "rule_agreement": 0.125,
+    "action_counts": {
+      "run_compute": 920,
+      "fetch_record": 40
+    }
+  },
+  "dev_planner": {
+    "overall": {
+      "n": 12,
+      "completion": 0.0,
+      "mean_actions": 8.0,
+      "mean_return": -0.8000000000000002,
+      "invalid_action_rate": 0.0
+    },
+    "by_scenario": {
+      "clean": {
+        "n": 4,
+        "completion": 0.0,
+        "mean_actions": 8.0,
+        "mean_return": -0.8,
+        "invalid_action_rate": 0.0
+      },
+      "missing": {
+        "n": 4,
+        "completion": 0.0,
+        "mean_actions": 8.0,
+        "mean_return": -0.8,
+        "invalid_action_rate": 0.0
+      },
+      "tool_failure": {
+        "n": 4,
+        "completion": 0.0,
+        "mean_actions": 8.0,
+        "mean_return": -0.8,
+        "invalid_action_rate": 0.0
+      }
+    },
+    "rule_agreement": 0.125,
+    "action_counts": {
+      "run_compute": 92,
+      "fetch_record": 4
+    }
+  },
+  "parser": {
+    "n": 120,
+    "exact_match": 1.0,
+    "item_contained_match": 1.0,
+    "horizon_budget_match": 1.0,
+    "prompt_id": "parser-v2",
+    "examples": [
+      {
+        "task_id": "test-tool_failure-014",
+        "ok": true,
+        "raw": "```json\n{\"item\": \"cable\", \"horizon\": 7, \"budget\": 40}\n```",
+        "spec": {
+          "item": "cable",
+          "horizon": 7,
+          "budget": 40
+        }
+      },
+      {
+        "task_id": "test-missing-032",
+        "ok": true,
+        "raw": "```json\n{\"item\": \"motor\", \"horizon\": 7, \"budget\": 20}\n```",
+        "spec": {
+          "item": "motor",
+          "horizon": 7,
+          "budget": 20
+        }
+      },
+      {
+        "task_id": "test-tool_failure-008",
+        "ok": true,
+        "raw": "```json\n{\"item\": \"battery\", \"horizon\": 7, \"budget\": 40}\n```",
+        "spec": {
+          "item": "battery",
+          "horizon": 7,
+          "budget": 40
+        }
+      }
+    ]
+  }
+}
